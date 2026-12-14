@@ -1,20 +1,20 @@
 {
-  "versionCode": 41,
-  "versionName": "3.11.0",
+  "versionCode": 42,
+  "versionName": "3.12.0",
   "size": "约 3.1 MB",
-  "md5": "0490ec95d36d72abd7214d734b6c8ab1",
-  "downloadUrl": "https://wang559.github.io/liuliang-update/liuliang-monitor-41.apk",
+  "md5": "300cd06677a5dd2d3f354afc24d58407",
+  "downloadUrl": "https://wang559.github.io/liuliang-update/liuliang-monitor-42.apk",
   "downloadUrls": [
-    "https://wang559.github.io/liuliang-update/liuliang-monitor-41.apk",
-    "https://cdn.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-41.apk",
-    "https://fastly.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-41.apk",
-    "https://gcore.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-41.apk",
+    "https://wang559.github.io/liuliang-update/liuliang-monitor-42.apk",
+    "https://cdn.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-42.apk",
+    "https://fastly.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-42.apk",
+    "https://gcore.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-42.apk",
     "https://wang559.github.io/liuliang-update/liuliang-monitor.apk"
   ],
   "changelog": [
-    "「我的」页重新设计：顶部概览卡 + 流量卡设置 / 通用 / 耳机设置 三个独立分区，记住上次停留的分区",
-    "流量卡设置：账号管理、当前卡片详情、三种桌面小组件入口集中展示",
-    "通用：版本与更新、查询缓存一键清空、本地数据说明",
-    "耳机设置：设备状态卡片、前往耳机控制 / 重新连接、进入耳机页自动连接开关、连接与兼容说明"
+    "修正 FitBuds Pro 降噪模式顺序：1 深度降噪 / 2 宽频降噪 / 3 防风噪 / 4 环境声 / 5 舒适降噪 / 6 降噪关（此前 2~5 档名称错位）",
+    "新增「模式校准」：可逐档试听并手动指定每个档位对应的真实模式名称，保存后立即生效、本地持久化",
+    "修复首次连接时状态栏显示「模式 1」而不是模式名称的问题",
+    "诊断日志补充设备名与 ANC 槽位信息，便于后续核对"
   ]
 }
