@@ -1,19 +1,20 @@
 {
-  "versionCode": 40,
-  "versionName": "3.10.0",
+  "versionCode": 41,
+  "versionName": "3.11.0",
   "size": "约 3.1 MB",
-  "md5": "3cef70b2d9df5eeeabe161f3aba8d4ed",
-  "downloadUrl": "https://wang559.github.io/liuliang-update/liuliang-monitor-40.apk",
+  "md5": "0490ec95d36d72abd7214d734b6c8ab1",
+  "downloadUrl": "https://wang559.github.io/liuliang-update/liuliang-monitor-41.apk",
   "downloadUrls": [
-    "https://wang559.github.io/liuliang-update/liuliang-monitor-40.apk",
-    "https://cdn.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-40.apk",
-    "https://fastly.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-40.apk",
-    "https://gcore.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-40.apk",
+    "https://wang559.github.io/liuliang-update/liuliang-monitor-41.apk",
+    "https://cdn.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-41.apk",
+    "https://fastly.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-41.apk",
+    "https://gcore.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-41.apk",
     "https://wang559.github.io/liuliang-update/liuliang-monitor.apk"
   ],
   "changelog": [
-    "耳机模式全部显示中文名称：深度降噪 / 舒适降噪 / 宽频降噪 / 防风噪 / 环境声 / 降噪关（未识别槽位也按 FitBuds 六档命名）",
-    "切换模式后自动回读校验，未生效会提示设备实际模式；新增「逐档检测」按钮一次校验全部档位并恢复原模式",
-    "电量改为读取 0xF2 设备状态帧，分别显示左耳、右耳、充电仓电量（充电仓合盖离线时显示 --），0xD0 作为兜底"
+    "「我的」页重新设计：顶部概览卡 + 流量卡设置 / 通用 / 耳机设置 三个独立分区，记住上次停留的分区",
+    "流量卡设置：账号管理、当前卡片详情、三种桌面小组件入口集中展示",
+    "通用：版本与更新、查询缓存一键清空、本地数据说明",
+    "耳机设置：设备状态卡片、前往耳机控制 / 重新连接、进入耳机页自动连接开关、连接与兼容说明"
   ]
 }
