@@ -1,22 +1,19 @@
 {
-  "versionCode": 43,
-  "versionName": "3.13.0",
+  "versionCode": 44,
+  "versionName": "3.14.0",
   "size": "约 3.1 MB",
-  "md5": "f671ba53b3224485c1745d99c599ca8d",
-  "downloadUrl": "https://wang559.github.io/liuliang-update/liuliang-monitor-43.apk",
+  "md5": "ac036400efb48dd9688a77914d93ccef",
+  "downloadUrl": "https://wang559.github.io/liuliang-update/liuliang-monitor-44.apk",
   "downloadUrls": [
-    "https://wang559.github.io/liuliang-update/liuliang-monitor-43.apk",
-    "https://cdn.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-43.apk",
-    "https://fastly.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-43.apk",
-    "https://gcore.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-43.apk",
+    "https://wang559.github.io/liuliang-update/liuliang-monitor-44.apk",
+    "https://cdn.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-44.apk",
+    "https://fastly.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-44.apk",
+    "https://gcore.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-44.apk",
     "https://wang559.github.io/liuliang-update/liuliang-monitor.apk"
   ],
   "changelog": [
-    "修正 FitBuds Pro 真实 ANC 槽位 0x16 与五档映射：1 深度降噪 / 2 宽频降噪 / 3 防风噪 / 4 环境声 / 5 降噪关",
-    "新增「操控设置」：左耳/右耳 × 轻触两下/三下/长按均可自定义功能，支持降噪循环（勾选 2~3 个模式），写入后回读校验",
-    "新增「耳机位置」：记录耳机最近一次连接时手机所在位置，支持一键在地图中打开（仅本地保存）",
-    "新增耳机电量小组件：桌面查看左右耳/充电仓电量与当前模式，点击按钮直接切换降噪模式",
-    "新增 6 套主题：深空科技 / 霓虹赛博 / 极简白 / 活力橙 / 森野青 / 暗夜鎏金，立即生效并记住选择",
-    "SPP 连接增加 FitBuds Pro 的 RFCOMM channel 14 通道兜底"
+    "全面屏适配：内容延伸至状态栏与导航栏后方，页面背景真正到顶，标题下移避开状态栏与挖孔",
+    "状态栏 / 导航栏透明，图标颜色随主题自动切换（浅色主题用深色图标）",
+    "适配系统手势条与软键盘高度，底部导航栏和输入框不再被遮挡"
   ]
 }
