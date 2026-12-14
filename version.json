@@ -1,12 +1,12 @@
 {
-  "versionCode": 29,
-  "versionName": "2.9.0",
+  "versionCode": 30,
+  "versionName": "3.0.0",
   "size": "约 3.1 MB",
   "downloadUrl": "https://wang559.github.io/liuliang-update/liuliang-monitor.apk",
   "changelog": [
-    "更新地址升级为永久固定链接，不再依赖临时隧道",
-    "以后发版自动提示更新，无需手动改地址",
+    "永久固定更新地址，打开即自动检查升级",
     "深色数据舱界面，半圆流量仪表更直观",
-    "用量趋势图、平台分段切换、WiFi 信息一键复制"
+    "用量趋势图、平台分段切换、WiFi 信息一键复制",
+    "细节体验优化"
   ]
 }
