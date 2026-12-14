@@ -1,19 +1,19 @@
 {
-  "versionCode": 39,
-  "versionName": "3.9.0",
+  "versionCode": 40,
+  "versionName": "3.10.0",
   "size": "约 3.1 MB",
-  "md5": "777e8acf28d831dd6a9de89ea93cfd4b",
-  "downloadUrl": "https://wang559.github.io/liuliang-update/liuliang-monitor-39.apk",
+  "md5": "3cef70b2d9df5eeeabe161f3aba8d4ed",
+  "downloadUrl": "https://wang559.github.io/liuliang-update/liuliang-monitor-40.apk",
   "downloadUrls": [
-    "https://wang559.github.io/liuliang-update/liuliang-monitor-39.apk",
-    "https://cdn.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-39.apk",
-    "https://fastly.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-39.apk",
-    "https://gcore.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-39.apk",
+    "https://wang559.github.io/liuliang-update/liuliang-monitor-40.apk",
+    "https://cdn.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-40.apk",
+    "https://fastly.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-40.apk",
+    "https://gcore.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-40.apk",
     "https://wang559.github.io/liuliang-update/liuliang-monitor.apk"
   ],
   "changelog": [
-    "耳机诊断增强：SPP 连不上时自动进行 BLE 扫描，寻找耳机真实的 BLE 控制端点（TWS 的 BLE 地址可能与已配对地址不同）",
-    "BLE 连接后打印完整 GATT 服务/特征列表，并自动尝试 V1/V2 两种查询帧，日志会记录每个源、每一步的原始收发",
-    "无改动流量页与小部件"
+    "耳机模式全部显示中文名称：深度降噪 / 舒适降噪 / 宽频降噪 / 防风噪 / 环境声 / 降噪关（未识别槽位也按 FitBuds 六档命名）",
+    "切换模式后自动回读校验，未生效会提示设备实际模式；新增「逐档检测」按钮一次校验全部档位并恢复原模式",
+    "电量改为读取 0xF2 设备状态帧，分别显示左耳、右耳、充电仓电量（充电仓合盖离线时显示 --），0xD0 作为兜底"
   ]
 }
