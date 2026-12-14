@@ -1,20 +1,19 @@
 {
-  "versionCode": 38,
-  "versionName": "3.8.0",
+  "versionCode": 39,
+  "versionName": "3.9.0",
   "size": "约 3.1 MB",
-  "md5": "7651bc410ec4a29f2d26d7605263b0a0",
-  "downloadUrl": "https://wang559.github.io/liuliang-update/liuliang-monitor-38.apk",
+  "md5": "777e8acf28d831dd6a9de89ea93cfd4b",
+  "downloadUrl": "https://wang559.github.io/liuliang-update/liuliang-monitor-39.apk",
   "downloadUrls": [
-    "https://wang559.github.io/liuliang-update/liuliang-monitor-38.apk",
-    "https://cdn.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-38.apk",
-    "https://fastly.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-38.apk",
-    "https://gcore.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-38.apk",
+    "https://wang559.github.io/liuliang-update/liuliang-monitor-39.apk",
+    "https://cdn.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-39.apk",
+    "https://fastly.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-39.apk",
+    "https://gcore.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-39.apk",
     "https://wang559.github.io/liuliang-update/liuliang-monitor.apk"
   ],
   "changelog": [
-    "升级下载提速：内置 GitHub Pages、jsDelivr（cdn/fastly/gcore）多个下载源，下载前自动测速并选择最快线路",
-    "支持断点续传与失败自动切换线路；安装包带 MD5 校验，镜像尚未同步或文件损坏时自动换下一个源",
-    "更新进度显示实时下载速度、剩余时间与当前线路",
-    "检查更新失败时自动切换镜像获取版本信息"
+    "耳机诊断增强：SPP 连不上时自动进行 BLE 扫描，寻找耳机真实的 BLE 控制端点（TWS 的 BLE 地址可能与已配对地址不同）",
+    "BLE 连接后打印完整 GATT 服务/特征列表，并自动尝试 V1/V2 两种查询帧，日志会记录每个源、每一步的原始收发",
+    "无改动流量页与小部件"
   ]
 }
