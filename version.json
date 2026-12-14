@@ -1,12 +1,11 @@
 {
-  "versionCode": 31,
-  "versionName": "3.1.0",
+  "versionCode": 32,
+  "versionName": "3.2.0",
   "size": "约 3.1 MB",
   "downloadUrl": "https://wang559.github.io/liuliang-update/liuliang-monitor.apk",
   "changelog": [
-    "新增 5 分钟查询缓存，避免频繁查询服务商接口",
-    "用量趋势图优化：单条数据不再撑满，变化趋势更直观",
-    "趋势记录改为按次记录（缓存期内不重复记录）",
-    "细节体验优化"
+    "新增桌面小组件（适配小米/HyperOS 等桌面）：显示剩余流量、进度、已用和余额",
+    "小组件支持一键刷新，点击卡片直接打开应用",
+    "保留 5 分钟查询缓存与趋势图优化"
   ]
 }
