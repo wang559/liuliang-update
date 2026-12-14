@@ -1,10 +1,11 @@
 {
-  "versionCode": 32,
-  "versionName": "3.2.0",
+  "versionCode": 33,
+  "versionName": "3.3.0",
   "size": "约 3.1 MB",
   "downloadUrl": "https://wang559.github.io/liuliang-update/liuliang-monitor.apk",
   "changelog": [
-    "新增桌面小组件（适配小米/HyperOS 等桌面）：显示剩余流量、进度、已用和余额",
+    "优化桌面小组件兼容性：补充真实预览图，小米/HyperOS 桌面更容易识别显示",
+    "新增「添加到手机桌面」一键入口（设置里），不用再翻小部件列表",
     "小组件支持一键刷新，点击卡片直接打开应用",
     "保留 5 分钟查询缓存与趋势图优化"
   ]
