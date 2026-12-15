@@ -1,20 +1,18 @@
 {
-  "versionCode": 45,
-  "versionName": "3.15.0",
-  "size": "约 3.1 MB",
-  "md5": "4689dfa8f42088c1c0d13b11f35ad6e5",
-  "downloadUrl": "https://wang559.github.io/liuliang-update/liuliang-monitor-45.apk",
+  "versionCode": 46,
+  "versionName": "3.16.0",
+  "size": "3.1 MB",
+  "md5": "d2c8108377dddbd3c0496a51fde8d378",
+  "downloadUrl": "https://wang559.github.io/liuliang-update/liuliang-monitor-46.apk",
   "downloadUrls": [
-    "https://wang559.github.io/liuliang-update/liuliang-monitor-45.apk",
-    "https://cdn.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-45.apk",
-    "https://fastly.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-45.apk",
-    "https://gcore.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-45.apk",
+    "https://wang559.github.io/liuliang-update/liuliang-monitor-46.apk",
+    "https://cdn.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-46.apk",
+    "https://fastly.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-46.apk",
+    "https://gcore.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-46.apk",
     "https://wang559.github.io/liuliang-update/liuliang-monitor.apk"
   ],
   "changelog": [
-    "移除流量 / 耳机 / 我的三个页面顶部的大标题，界面更清爽、内容更靠上",
-    "耳机重连按钮移入顶部设备卡片右上角",
-    "修复耳机电量小组件在部分桌面（小米澎湃OS）不显示的问题：补充预览图并规范组件名称「耳机控制 · 电量与模式」",
-    "我的页吸顶分段栏在全面屏下正确避开状态栏"
+    "「我的」页内部分段顺序调整：流量卡设置 → 耳机设置 → 通用，通用配置移到最后",
+    "分段按钮文案、样式与默认选中项保持不变"
   ]
 }
