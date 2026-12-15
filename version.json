@@ -1,17 +1,18 @@
 {
-  "versionCode": 57,
-  "versionName": "3.19.8",
+  "versionCode": 58,
+  "versionName": "3.19.9",
   "size": "3.8 MB",
-  "md5": "3d8f8495253260434711853fa8f59654",
-  "downloadUrl": "https://wang559.github.io/liuliang-update/liuliang-monitor-57.apk",
+  "md5": "fb092256d07fa0a7fdde7916c9203cc3",
+  "downloadUrl": "https://wang559.github.io/liuliang-update/liuliang-monitor-58.apk",
   "downloadUrls": [
-    "https://wang559.github.io/liuliang-update/liuliang-monitor-57.apk",
-    "https://cdn.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-57.apk",
-    "https://fastly.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-57.apk",
-    "https://gcore.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-57.apk",
+    "https://wang559.github.io/liuliang-update/liuliang-monitor-58.apk",
+    "https://cdn.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-58.apk",
+    "https://fastly.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-58.apk",
+    "https://gcore.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-58.apk",
     "https://wang559.github.io/liuliang-update/liuliang-monitor.apk"
   ],
   "changelog": [
+    "修复首次绑定车辆时误报「系统密钥库不可用」的问题：登录令牌保存后的校验改为只检查令牌，不再受车辆信息尚未写入的影响",
     "新增「我的车辆」只读车况同步：支持长城汽车/哈弗智家账号短信验证码登录，需在官方 App 中把车辆共享给所用手机号；同一账号登录方寸台会与官方 App 互相顶号",
     "「我的」页新增车辆卡片：显示车名、车牌/VIN 尾号、锁车状态、续航、油量、里程与数据更新时间；未绑定可一键绑定，解绑只清本机不影响官方账号",
     "全新车况详情页：写实展车台主卡（状态结论、续航/油量/里程、油量格）、胎压 2×2 卡片、车门车窗/动力/空调舒适/告警/混动全量字段双列规格表、位置卡片可调起地图",
