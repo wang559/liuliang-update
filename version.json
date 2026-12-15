@@ -1,19 +1,19 @@
 {
-  "versionCode": 47,
-  "versionName": "3.17.0",
+  "versionCode": 48,
+  "versionName": "3.18.0",
   "size": "3.1 MB",
-  "md5": "bf80d391b727cbfc6b0bf5aaab5eae63",
-  "downloadUrl": "https://wang559.github.io/liuliang-update/liuliang-monitor-47.apk",
+  "md5": "5dc5ee5dc50ae3b62df57d77a5d6c0a6",
+  "downloadUrl": "https://wang559.github.io/liuliang-update/liuliang-monitor-48.apk",
   "downloadUrls": [
-    "https://wang559.github.io/liuliang-update/liuliang-monitor-47.apk",
-    "https://cdn.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-47.apk",
-    "https://fastly.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-47.apk",
-    "https://gcore.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-47.apk",
+    "https://wang559.github.io/liuliang-update/liuliang-monitor-48.apk",
+    "https://cdn.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-48.apk",
+    "https://fastly.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-48.apk",
+    "https://gcore.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-48.apk",
     "https://wang559.github.io/liuliang-update/liuliang-monitor.apk"
   ],
   "changelog": [
-    "耳机小组件改为 4×1 紧凑布局，两行铺满，消除底部大片留白",
-    "耳机小组件支持点击切换降噪模式：切换中高亮、成功/失败均有反馈；App 前台时复用现有蓝牙连接",
-    "全部桌面小组件跟随 App 主题配色（深空科技 / 霓虹赛博 / 极简白 / 活力橙 / 森野青 / 暗夜鎏金）"
+    "修复耳机位置「去地图」打开一堆无关信息：改用高德/百度/腾讯原生打点协议，精确定位到坐标点，并做 WGS84 坐标转换",
+    "定位卡片新增离线位置预览图与「高德 / 百度 / 更多」地图按钮，位置仍仅保存在本机、不联网、不上传",
+    "修复主题对比度：仪表大数字、弧线渐变、趋势柱状图全部跟随主题配色；极简白下数字与柱子清晰可读"
   ]
 }
