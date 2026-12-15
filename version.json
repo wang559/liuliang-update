@@ -1,18 +1,19 @@
 {
-  "versionCode": 46,
-  "versionName": "3.16.0",
+  "versionCode": 47,
+  "versionName": "3.17.0",
   "size": "3.1 MB",
-  "md5": "d2c8108377dddbd3c0496a51fde8d378",
-  "downloadUrl": "https://wang559.github.io/liuliang-update/liuliang-monitor-46.apk",
+  "md5": "bf80d391b727cbfc6b0bf5aaab5eae63",
+  "downloadUrl": "https://wang559.github.io/liuliang-update/liuliang-monitor-47.apk",
   "downloadUrls": [
-    "https://wang559.github.io/liuliang-update/liuliang-monitor-46.apk",
-    "https://cdn.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-46.apk",
-    "https://fastly.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-46.apk",
-    "https://gcore.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-46.apk",
+    "https://wang559.github.io/liuliang-update/liuliang-monitor-47.apk",
+    "https://cdn.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-47.apk",
+    "https://fastly.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-47.apk",
+    "https://gcore.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-47.apk",
     "https://wang559.github.io/liuliang-update/liuliang-monitor.apk"
   ],
   "changelog": [
-    "「我的」页内部分段顺序调整：流量卡设置 → 耳机设置 → 通用，通用配置移到最后",
-    "分段按钮文案、样式与默认选中项保持不变"
+    "耳机小组件改为 4×1 紧凑布局，两行铺满，消除底部大片留白",
+    "耳机小组件支持点击切换降噪模式：切换中高亮、成功/失败均有反馈；App 前台时复用现有蓝牙连接",
+    "全部桌面小组件跟随 App 主题配色（深空科技 / 霓虹赛博 / 极简白 / 活力橙 / 森野青 / 暗夜鎏金）"
   ]
 }
