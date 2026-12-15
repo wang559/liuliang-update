@@ -1,19 +1,20 @@
 {
-  "versionCode": 48,
-  "versionName": "3.18.0",
+  "versionCode": 49,
+  "versionName": "3.19.0",
   "size": "3.1 MB",
-  "md5": "5dc5ee5dc50ae3b62df57d77a5d6c0a6",
-  "downloadUrl": "https://wang559.github.io/liuliang-update/liuliang-monitor-48.apk",
+  "md5": "db0eb3405583621da9c361947fec473d",
+  "downloadUrl": "https://wang559.github.io/liuliang-update/liuliang-monitor-49.apk",
   "downloadUrls": [
-    "https://wang559.github.io/liuliang-update/liuliang-monitor-48.apk",
-    "https://cdn.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-48.apk",
-    "https://fastly.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-48.apk",
-    "https://gcore.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-48.apk",
+    "https://wang559.github.io/liuliang-update/liuliang-monitor-49.apk",
+    "https://cdn.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-49.apk",
+    "https://fastly.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-49.apk",
+    "https://gcore.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-49.apk",
     "https://wang559.github.io/liuliang-update/liuliang-monitor.apk"
   ],
   "changelog": [
-    "修复耳机位置「去地图」打开一堆无关信息：改用高德/百度/腾讯原生打点协议，精确定位到坐标点，并做 WGS84 坐标转换",
-    "定位卡片新增离线位置预览图与「高德 / 百度 / 更多」地图按钮，位置仍仅保存在本机、不联网、不上传",
-    "修复主题对比度：仪表大数字、弧线渐变、趋势柱状图全部跟随主题配色；极简白下数字与柱子清晰可读"
+    "应用正式更名为「方寸台」，启用全新「青玉方寸」Logo，清新通透不沉闷",
+    "流量首页移除右上角「+」添加入口，界面更清爽；添加流量卡仍可从空状态与卡片按钮进入",
+    "耳机小组件新增两款尺寸：2×2「耳机电量盘」（大电量环+三路电量，快捷切降噪）与 4×3「耳机全景台」（三路大电量环+5档切换+位置/按键入口）",
+    "全部组件跟随主题配色，支持点击切换降噪模式"
   ]
 }
