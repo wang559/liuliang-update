@@ -1,19 +1,20 @@
 {
-  "versionCode": 56,
-  "versionName": "3.19.7",
-  "size": "3.7 MB",
-  "md5": "f1cfed0801f09558195aa70c7b4b1efe",
-  "downloadUrl": "https://wang559.github.io/liuliang-update/liuliang-monitor-56.apk",
+  "versionCode": 57,
+  "versionName": "3.19.8",
+  "size": "3.8 MB",
+  "md5": "3d8f8495253260434711853fa8f59654",
+  "downloadUrl": "https://wang559.github.io/liuliang-update/liuliang-monitor-57.apk",
   "downloadUrls": [
-    "https://wang559.github.io/liuliang-update/liuliang-monitor-56.apk",
-    "https://cdn.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-56.apk",
-    "https://fastly.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-56.apk",
-    "https://gcore.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-56.apk",
+    "https://wang559.github.io/liuliang-update/liuliang-monitor-57.apk",
+    "https://cdn.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-57.apk",
+    "https://fastly.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-57.apk",
+    "https://gcore.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-57.apk",
     "https://wang559.github.io/liuliang-update/liuliang-monitor.apk"
   ],
   "changelog": [
-    "全新应用图标「极光方环」：墨色渐变底 + 青柠渐变方环与发光节点，含自适应图标全套、圆形图标、通知栏单色图标与启动底色",
-    "浅色主题小组件改为通透蓝白风格：冷白渐变底、白色浮块按钮、白底蓝字刷新胶囊、蓝色进度条与圆环",
-    "App 配色重构：深色与浅色主题改为中性灰阶 + 单一强调色，并叠加克制的同色系渐变（背景微晕、卡片纵向渐变、绿色按钮/进度渐变）"
+    "新增「我的车辆」只读车况同步：支持长城汽车/哈弗智家账号短信验证码登录，需在官方 App 中把车辆共享给所用手机号；同一账号登录方寸台会与官方 App 互相顶号",
+    "「我的」页新增车辆卡片：显示车名、车牌/VIN 尾号、锁车状态、续航、油量、里程与数据更新时间；未绑定可一键绑定，解绑只清本机不影响官方账号",
+    "全新车况详情页：写实展车台主卡（状态结论、续航/油量/里程、油量格）、胎压 2×2 卡片、车门车窗/动力/空调舒适/告警/混动全量字段双列规格表、位置卡片可调起地图",
+    "私密性保护：短信一次性登录不存密码，令牌经 Android Keystore AES-GCM 加密存储并排除出系统备份；车况数据仅本机解析、直连官方接口，不经中转服务器；发布包不输出任何凭证日志"
   ]
 }
