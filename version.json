@@ -1,17 +1,20 @@
 {
-  "versionCode": 51,
-  "versionName": "3.19.2",
+  "versionCode": 52,
+  "versionName": "3.19.3",
   "size": "3.1 MB",
-  "md5": "08e97df3b811be2fb1753f4852d5e64b",
-  "downloadUrl": "https://wang559.github.io/liuliang-update/liuliang-monitor-51.apk",
+  "md5": "9b0de8c67d3d19ed964e5bb821436b66",
+  "downloadUrl": "https://wang559.github.io/liuliang-update/liuliang-monitor-52.apk",
   "downloadUrls": [
-    "https://wang559.github.io/liuliang-update/liuliang-monitor-51.apk",
-    "https://cdn.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-51.apk",
-    "https://fastly.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-51.apk",
-    "https://gcore.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-51.apk",
+    "https://wang559.github.io/liuliang-update/liuliang-monitor-52.apk",
+    "https://cdn.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-52.apk",
+    "https://fastly.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-52.apk",
+    "https://gcore.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-52.apk",
     "https://wang559.github.io/liuliang-update/liuliang-monitor.apk"
   ],
   "changelog": [
-    "「流量卡·标准」「耳机电量盘」两款小组件改为固定尺寸，继续优化在 HyperOS 负一屏的添加兼容性"
+    "耳机电量盘（2×2）优化：大圆环配三路「左耳/右耳/充电仓」电量，信息更饱满不截断，设备名精简显示",
+    "流量卡·标准（4×2）优化：放大标题字号、内容撑满消除中间留白",
+    "充电仓电量兜底：优先实时读取，读不到时显示最后一次有效电量，不再闪成 --",
+    "「我的」页全新设计：主题切换移到概览卡右上角，底部弹层选择 6 套主题；概览卡升级光晕与连接状态点，通用面板精简"
   ]
 }
