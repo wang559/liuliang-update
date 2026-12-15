@@ -1,17 +1,17 @@
 {
-  "versionCode": 54,
-  "versionName": "3.19.5",
-  "size": "3.1 MB",
-  "md5": "194b80a299bc26dae434c4cd74c4f434",
-  "downloadUrl": "https://wang559.github.io/liuliang-update/liuliang-monitor-54.apk",
+  "versionCode": 55,
+  "versionName": "3.19.6",
+  "size": "3.2 MB",
+  "md5": "7e3dc7edb7dd9d9536e7b0580cb5e506",
+  "downloadUrl": "https://wang559.github.io/liuliang-update/liuliang-monitor-55.apk",
   "downloadUrls": [
-    "https://wang559.github.io/liuliang-update/liuliang-monitor-54.apk",
-    "https://cdn.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-54.apk",
-    "https://fastly.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-54.apk",
-    "https://gcore.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-54.apk",
+    "https://wang559.github.io/liuliang-update/liuliang-monitor-55.apk",
+    "https://cdn.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-55.apk",
+    "https://fastly.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-55.apk",
+    "https://gcore.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-55.apk",
     "https://wang559.github.io/liuliang-update/liuliang-monitor.apk"
   ],
   "changelog": [
-    "Phone 督察新增「实时」模式：切换后输出框实时滚动显示上传事件，支持自动滚动与清空；明文 HTTP 可查看请求头与正文片段，HTTPS 仅显示目标与上传字节"
+    "耳机小组件新增连接状态：已连接/未连接胶囊，断连后电量变灰；系统蓝牙断开广播触发即时刷新，重连自动恢复"
   ]
 }
