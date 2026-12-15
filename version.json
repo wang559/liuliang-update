@@ -1,20 +1,17 @@
 {
-  "versionCode": 49,
-  "versionName": "3.19.0",
+  "versionCode": 50,
+  "versionName": "3.19.1",
   "size": "3.1 MB",
-  "md5": "db0eb3405583621da9c361947fec473d",
-  "downloadUrl": "https://wang559.github.io/liuliang-update/liuliang-monitor-49.apk",
+  "md5": "094f7076b715cd65761e5f34e67925bf",
+  "downloadUrl": "https://wang559.github.io/liuliang-update/liuliang-monitor-50.apk",
   "downloadUrls": [
-    "https://wang559.github.io/liuliang-update/liuliang-monitor-49.apk",
-    "https://cdn.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-49.apk",
-    "https://fastly.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-49.apk",
-    "https://gcore.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-49.apk",
+    "https://wang559.github.io/liuliang-update/liuliang-monitor-50.apk",
+    "https://cdn.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-50.apk",
+    "https://fastly.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-50.apk",
+    "https://gcore.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-50.apk",
     "https://wang559.github.io/liuliang-update/liuliang-monitor.apk"
   ],
   "changelog": [
-    "应用正式更名为「方寸台」，启用全新「青玉方寸」Logo，清新通透不沉闷",
-    "流量首页移除右上角「+」添加入口，界面更清爽；添加流量卡仍可从空状态与卡片按钮进入",
-    "耳机小组件新增两款尺寸：2×2「耳机电量盘」（大电量环+三路电量，快捷切降噪）与 4×3「耳机全景台」（三路大电量环+5档切换+位置/按键入口）",
-    "全部组件跟随主题配色，支持点击切换降噪模式"
+    "优化「流量卡·标准」「耳机电量盘」两款小组件的声明配置，提升在 HyperOS 负一屏的添加兼容性"
   ]
 }
