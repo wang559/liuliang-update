@@ -1,17 +1,19 @@
 {
-  "versionCode": 55,
-  "versionName": "3.19.6",
-  "size": "3.2 MB",
-  "md5": "7e3dc7edb7dd9d9536e7b0580cb5e506",
-  "downloadUrl": "https://wang559.github.io/liuliang-update/liuliang-monitor-55.apk",
+  "versionCode": 56,
+  "versionName": "3.19.7",
+  "size": "3.7 MB",
+  "md5": "f1cfed0801f09558195aa70c7b4b1efe",
+  "downloadUrl": "https://wang559.github.io/liuliang-update/liuliang-monitor-56.apk",
   "downloadUrls": [
-    "https://wang559.github.io/liuliang-update/liuliang-monitor-55.apk",
-    "https://cdn.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-55.apk",
-    "https://fastly.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-55.apk",
-    "https://gcore.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-55.apk",
+    "https://wang559.github.io/liuliang-update/liuliang-monitor-56.apk",
+    "https://cdn.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-56.apk",
+    "https://fastly.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-56.apk",
+    "https://gcore.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-56.apk",
     "https://wang559.github.io/liuliang-update/liuliang-monitor.apk"
   ],
   "changelog": [
-    "耳机小组件新增连接状态：已连接/未连接胶囊，断连后电量变灰；系统蓝牙断开广播触发即时刷新，重连自动恢复"
+    "全新应用图标「极光方环」：墨色渐变底 + 青柠渐变方环与发光节点，含自适应图标全套、圆形图标、通知栏单色图标与启动底色",
+    "浅色主题小组件改为通透蓝白风格：冷白渐变底、白色浮块按钮、白底蓝字刷新胶囊、蓝色进度条与圆环",
+    "App 配色重构：深色与浅色主题改为中性灰阶 + 单一强调色，并叠加克制的同色系渐变（背景微晕、卡片纵向渐变、绿色按钮/进度渐变）"
   ]
 }
