@@ -1,17 +1,17 @@
 {
-  "versionCode": 50,
-  "versionName": "3.19.1",
+  "versionCode": 51,
+  "versionName": "3.19.2",
   "size": "3.1 MB",
-  "md5": "094f7076b715cd65761e5f34e67925bf",
-  "downloadUrl": "https://wang559.github.io/liuliang-update/liuliang-monitor-50.apk",
+  "md5": "08e97df3b811be2fb1753f4852d5e64b",
+  "downloadUrl": "https://wang559.github.io/liuliang-update/liuliang-monitor-51.apk",
   "downloadUrls": [
-    "https://wang559.github.io/liuliang-update/liuliang-monitor-50.apk",
-    "https://cdn.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-50.apk",
-    "https://fastly.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-50.apk",
-    "https://gcore.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-50.apk",
+    "https://wang559.github.io/liuliang-update/liuliang-monitor-51.apk",
+    "https://cdn.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-51.apk",
+    "https://fastly.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-51.apk",
+    "https://gcore.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-51.apk",
     "https://wang559.github.io/liuliang-update/liuliang-monitor.apk"
   ],
   "changelog": [
-    "优化「流量卡·标准」「耳机电量盘」两款小组件的声明配置，提升在 HyperOS 负一屏的添加兼容性"
+    "「流量卡·标准」「耳机电量盘」两款小组件改为固定尺寸，继续优化在 HyperOS 负一屏的添加兼容性"
   ]
 }
