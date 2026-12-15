@@ -1,20 +1,17 @@
 {
-  "versionCode": 52,
-  "versionName": "3.19.3",
+  "versionCode": 53,
+  "versionName": "3.19.4",
   "size": "3.1 MB",
-  "md5": "9b0de8c67d3d19ed964e5bb821436b66",
-  "downloadUrl": "https://wang559.github.io/liuliang-update/liuliang-monitor-52.apk",
+  "md5": "64ff284c42ce9f6c746321641048ed57",
+  "downloadUrl": "https://wang559.github.io/liuliang-update/liuliang-monitor-53.apk",
   "downloadUrls": [
-    "https://wang559.github.io/liuliang-update/liuliang-monitor-52.apk",
-    "https://cdn.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-52.apk",
-    "https://fastly.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-52.apk",
-    "https://gcore.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-52.apk",
+    "https://wang559.github.io/liuliang-update/liuliang-monitor-53.apk",
+    "https://cdn.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-53.apk",
+    "https://fastly.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-53.apk",
+    "https://gcore.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-53.apk",
     "https://wang559.github.io/liuliang-update/liuliang-monitor.apk"
   ],
   "changelog": [
-    "耳机电量盘（2×2）优化：大圆环配三路「左耳/右耳/充电仓」电量，信息更饱满不截断，设备名精简显示",
-    "流量卡·标准（4×2）优化：放大标题字号、内容撑满消除中间留白",
-    "充电仓电量兜底：优先实时读取，读不到时显示最后一次有效电量，不再闪成 --",
-    "「我的」页全新设计：主题切换移到概览卡右上角，底部弹层选择 6 套主题；概览卡升级光晕与连接状态点，通用面板精简"
+    "流量卡·标准（4×2）组件进一步收紧中间留白：剩余流量数字放大至25sp、进度条加粗，辅助文字同步放大，行距拉满，信息更饱满醒目"
   ]
 }
