@@ -1,19 +1,20 @@
 {
-  "versionCode": 44,
-  "versionName": "3.14.0",
+  "versionCode": 45,
+  "versionName": "3.15.0",
   "size": "约 3.1 MB",
-  "md5": "ac036400efb48dd9688a77914d93ccef",
-  "downloadUrl": "https://wang559.github.io/liuliang-update/liuliang-monitor-44.apk",
+  "md5": "4689dfa8f42088c1c0d13b11f35ad6e5",
+  "downloadUrl": "https://wang559.github.io/liuliang-update/liuliang-monitor-45.apk",
   "downloadUrls": [
-    "https://wang559.github.io/liuliang-update/liuliang-monitor-44.apk",
-    "https://cdn.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-44.apk",
-    "https://fastly.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-44.apk",
-    "https://gcore.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-44.apk",
+    "https://wang559.github.io/liuliang-update/liuliang-monitor-45.apk",
+    "https://cdn.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-45.apk",
+    "https://fastly.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-45.apk",
+    "https://gcore.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-45.apk",
     "https://wang559.github.io/liuliang-update/liuliang-monitor.apk"
   ],
   "changelog": [
-    "全面屏适配：内容延伸至状态栏与导航栏后方，页面背景真正到顶，标题下移避开状态栏与挖孔",
-    "状态栏 / 导航栏透明，图标颜色随主题自动切换（浅色主题用深色图标）",
-    "适配系统手势条与软键盘高度，底部导航栏和输入框不再被遮挡"
+    "移除流量 / 耳机 / 我的三个页面顶部的大标题，界面更清爽、内容更靠上",
+    "耳机重连按钮移入顶部设备卡片右上角",
+    "修复耳机电量小组件在部分桌面（小米澎湃OS）不显示的问题：补充预览图并规范组件名称「耳机控制 · 电量与模式」",
+    "我的页吸顶分段栏在全面屏下正确避开状态栏"
   ]
 }
