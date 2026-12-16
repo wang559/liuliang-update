@@ -1,21 +1,21 @@
 {
-  "versionCode": 64,
-  "versionName": "3.22.0",
-  "size": "3.9 MB",
-  "md5": "0c339ce82b2f034d692bfc7d954d2e8f",
-  "downloadUrl": "https://wang559.github.io/liuliang-update/liuliang-monitor-64.apk",
+  "versionCode": 65,
+  "versionName": "3.23.0",
+  "size": "8.9 MB",
+  "md5": "8381718c3ae5da474d3ed5905f805648",
+  "downloadUrl": "https://wang559.github.io/liuliang-update/liuliang-monitor-65.apk",
   "downloadUrls": [
-    "https://wang559.github.io/liuliang-update/liuliang-monitor-64.apk",
-    "https://cdn.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-64.apk",
-    "https://fastly.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-64.apk",
-    "https://gcore.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-64.apk",
+    "https://wang559.github.io/liuliang-update/liuliang-monitor-65.apk",
+    "https://cdn.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-65.apk",
+    "https://fastly.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-65.apk",
+    "https://gcore.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-65.apk",
     "https://wang559.github.io/liuliang-update/liuliang-monitor.apk"
   ],
   "changelog": [
-    "新增首页并设为默认首页：顶部 3D 车辆卡片、紧凑流量小卡、快捷操作、耳机/督察状态与常用工具一屏直达",
-    "车辆从「我的」移至首页：3D 车模支持拖动旋转、翻转换面，点击进入 3D 详情舞台；开门/车窗/天窗/锁车状态实时联动",
-    "首页流量精简为紧凑小卡片：仅展示平台、账号、剩余流量、有效期与本次消耗，不占大屏",
-    "用量趋势纵轴修正：改为相邻两次记录的实际消耗差值（本次打开 0，下次消耗 20MB 即画在 20）",
-    "修复升级失败后「重试更新」按钮置灰无法点击；所有 Tab 支持左右滑动切换页面"
+    "首页与详情车辆升级为 Three.js 实时 3D 写实车模：可拖动旋转、翻转换面，开合车门、车窗、天窗与锁车灯光实时联动",
+    "HAVAL 风格前脸：六边形亮黑格栅+镀铬包边、矩阵点阵、横向格栅线、竖向日行灯与 HAVAL 字母标，蓝牌冀A·H6H6",
+    "深色与极简白主题分别适配 3D 舞台光照，车漆清漆材质与影棚环境反射离线渲染",
+    "设备不支持 WebGL 或模型加载失败时自动回退原矢量车模，功能不受影响",
+    "车模与解码器全量离线内嵌，零网络请求；安装包约 8.9 MB，覆盖安装即可升级"
   ]
 }
