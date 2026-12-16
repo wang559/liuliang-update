@@ -1,21 +1,21 @@
 {
-  "versionCode": 59,
+  "versionCode": 61,
   "versionName": "3.20.0",
-  "size": "3.8 MB",
-  "md5": "ce8b163b6aa657f7f5db25e1a07dc17a",
-  "downloadUrl": "https://wang559.github.io/liuliang-update/liuliang-monitor-59.apk",
+  "size": "3.9 MB",
+  "md5": "7c02c0e1b4494cab9eea226c87d9f39f",
+  "downloadUrl": "https://wang559.github.io/liuliang-update/liuliang-monitor-61.apk",
   "downloadUrls": [
-    "https://wang559.github.io/liuliang-update/liuliang-monitor-59.apk",
-    "https://cdn.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-59.apk",
-    "https://fastly.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-59.apk",
-    "https://gcore.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-59.apk",
+    "https://wang559.github.io/liuliang-update/liuliang-monitor-61.apk",
+    "https://cdn.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-61.apk",
+    "https://fastly.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-61.apk",
+    "https://gcore.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-61.apk",
     "https://wang559.github.io/liuliang-update/liuliang-monitor.apk"
   ],
   "changelog": [
-    "耳机页新增音乐动效模块：播放音乐时显示动态频谱（参考千千静听），含唱片封面、歌名/歌手、进度条与播放控制",
-    "频谱随真实音乐节奏变化，提供多种频谱样式可选；通过系统通知读取媒体会话，授权系统录制后本机 FFT 分析真实音频，失败自动回退节奏模拟频谱；不采麦克风、音频不上传",
-    "桌面耳机小组件新增音乐带：显示频谱、歌名/歌手与上一曲/播放/下一曲控制；无媒体或暂停时自动停止刷新",
-    "修复首次绑定车辆时误报「系统密钥库不可用」的问题",
-    "「我的车辆」只读车况同步与全新车况详情页（长城/哈弗智家短信登录，令牌 Keystore 加密、不存密码、数据仅本机解析）"
+    "强制回退到 3.20.0 功能版：解决已升级 3.20.1 设备无法降级安装的问题，本版可直接覆盖安装且保留车辆绑定等本地数据",
+    "内容为 3.20.0 原样（车况同步 + 音乐动效通知权限版），仅内部构建号提升以允许覆盖安装，功能与 3.20.0 完全一致",
+    "「我的车辆」只读车况同步与全新车况详情页（令牌 Keystore 加密、不存密码、数据仅本机解析）",
+    "耳机页音乐动效：播放时显示动态频谱、唱片封面、歌名/歌手与播放控制，桌面小组件同步音乐带",
+    "修复首次绑定车辆时误报「系统密钥库不可用」的问题"
   ]
 }
