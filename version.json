@@ -1,20 +1,20 @@
 {
-  "versionCode": 60,
-  "versionName": "3.20.1",
+  "versionCode": 59,
+  "versionName": "3.20.0",
   "size": "3.8 MB",
-  "md5": "3ffb934b0caf9a322ef76b4d4fe38448",
-  "downloadUrl": "https://wang559.github.io/liuliang-update/liuliang-monitor-60.apk",
+  "md5": "ce8b163b6aa657f7f5db25e1a07dc17a",
+  "downloadUrl": "https://wang559.github.io/liuliang-update/liuliang-monitor-59.apk",
   "downloadUrls": [
-    "https://wang559.github.io/liuliang-update/liuliang-monitor-60.apk",
-    "https://cdn.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-60.apk",
-    "https://fastly.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-60.apk",
-    "https://gcore.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-60.apk",
+    "https://wang559.github.io/liuliang-update/liuliang-monitor-59.apk",
+    "https://cdn.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-59.apk",
+    "https://fastly.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-59.apk",
+    "https://gcore.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-59.apk",
     "https://wang559.github.io/liuliang-update/liuliang-monitor.apk"
   ],
   "changelog": [
-    "音乐动效改为免通知权限版：彻底去掉被系统拦截的「通知使用权」，仅靠「系统录制」授权即可显示真实频谱，侧载安装也能正常授权",
-    "播放状态改由音频能量判断——有声音即显示动效、静音约15秒自动收起卡片与桌面组件；歌名显示「外部音频播放中」占位",
-    "保留动态频谱、唱片旋转与桌面小组件音乐带；去掉 App 内播放/切歌键，改由耳机触摸键控制；进度条改实时音量条，音频不上传、不留存",
+    "耳机页新增音乐动效模块：播放音乐时显示动态频谱（参考千千静听），含唱片封面、歌名/歌手、进度条与播放控制",
+    "频谱随真实音乐节奏变化，提供多种频谱样式可选；通过系统通知读取媒体会话，授权系统录制后本机 FFT 分析真实音频，失败自动回退节奏模拟频谱；不采麦克风、音频不上传",
+    "桌面耳机小组件新增音乐带：显示频谱、歌名/歌手与上一曲/播放/下一曲控制；无媒体或暂停时自动停止刷新",
     "修复首次绑定车辆时误报「系统密钥库不可用」的问题",
     "「我的车辆」只读车况同步与全新车况详情页（长城/哈弗智家短信登录，令牌 Keystore 加密、不存密码、数据仅本机解析）"
   ]
