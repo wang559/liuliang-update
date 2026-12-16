@@ -1,21 +1,21 @@
 {
-  "versionCode": 61,
-  "versionName": "3.20.0",
-  "size": "3.9 MB",
-  "md5": "7c02c0e1b4494cab9eea226c87d9f39f",
-  "downloadUrl": "https://wang559.github.io/liuliang-update/liuliang-monitor-61.apk",
+  "versionCode": 63,
+  "versionName": "3.21.1",
+  "size": "3.8 MB",
+  "md5": "25de09d12a04f73210f6057e8be301e2",
+  "downloadUrl": "https://wang559.github.io/liuliang-update/liuliang-monitor-63.apk",
   "downloadUrls": [
-    "https://wang559.github.io/liuliang-update/liuliang-monitor-61.apk",
-    "https://cdn.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-61.apk",
-    "https://fastly.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-61.apk",
-    "https://gcore.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-61.apk",
+    "https://wang559.github.io/liuliang-update/liuliang-monitor-63.apk",
+    "https://cdn.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-63.apk",
+    "https://fastly.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-63.apk",
+    "https://gcore.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-63.apk",
     "https://wang559.github.io/liuliang-update/liuliang-monitor.apk"
   ],
   "changelog": [
-    "强制回退到 3.20.0 功能版：解决已升级 3.20.1 设备无法降级安装的问题，本版可直接覆盖安装且保留车辆绑定等本地数据",
-    "内容为 3.20.0 原样（车况同步 + 音乐动效通知权限版），仅内部构建号提升以允许覆盖安装，功能与 3.20.0 完全一致",
-    "「我的车辆」只读车况同步与全新车况详情页（令牌 Keystore 加密、不存密码、数据仅本机解析）",
-    "耳机页音乐动效：播放时显示动态频谱、唱片封面、歌名/歌手与播放控制，桌面小组件同步音乐带",
-    "修复首次绑定车辆时误报「系统密钥库不可用」的问题"
+    "实时请求列表改为最新置顶：新请求插到最上方并高亮，无需下滑即可看到最新一条；去掉自动滚底",
+    "流量页卡片顺序调整：用量趋势紧跟在剩余流量卡下方，之后才是设备/WiFi/有效期等其他卡片（两平台共用趋势卡，切换只换数据不换位置）",
+    "用量趋势改为高级感折线图：平滑曲线+渐变面积，横轴时间、纵轴流量(MB)、刻度网格、数据点与最新值气泡；沿用薄荷绿→青柠渐变、适配深浅主题；历史 GB 数据自动换算 MB 显示",
+    "督察增强：连接详情新增「传输的信息·收发样本」，可切换可打印文本/十六进制；TCP 双向+DNS 采样，私有 TCP/HTTP/DNS 可看到真实字段，HTTPS 仍标注加密不可见",
+    "督察增强：定位/通讯录/相册敏感请求高亮染色+标签，顶部统计卡新增「敏感访问」计数，基于域名+内容特征识别；数据仅本机、不上传"
   ]
 }
