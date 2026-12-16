@@ -1,21 +1,21 @@
 {
-  "versionCode": 63,
-  "versionName": "3.21.1",
-  "size": "3.8 MB",
-  "md5": "25de09d12a04f73210f6057e8be301e2",
-  "downloadUrl": "https://wang559.github.io/liuliang-update/liuliang-monitor-63.apk",
+  "versionCode": 64,
+  "versionName": "3.22.0",
+  "size": "3.9 MB",
+  "md5": "0c339ce82b2f034d692bfc7d954d2e8f",
+  "downloadUrl": "https://wang559.github.io/liuliang-update/liuliang-monitor-64.apk",
   "downloadUrls": [
-    "https://wang559.github.io/liuliang-update/liuliang-monitor-63.apk",
-    "https://cdn.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-63.apk",
-    "https://fastly.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-63.apk",
-    "https://gcore.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-63.apk",
+    "https://wang559.github.io/liuliang-update/liuliang-monitor-64.apk",
+    "https://cdn.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-64.apk",
+    "https://fastly.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-64.apk",
+    "https://gcore.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-64.apk",
     "https://wang559.github.io/liuliang-update/liuliang-monitor.apk"
   ],
   "changelog": [
-    "实时请求列表改为最新置顶：新请求插到最上方并高亮，无需下滑即可看到最新一条；去掉自动滚底",
-    "流量页卡片顺序调整：用量趋势紧跟在剩余流量卡下方，之后才是设备/WiFi/有效期等其他卡片（两平台共用趋势卡，切换只换数据不换位置）",
-    "用量趋势改为高级感折线图：平滑曲线+渐变面积，横轴时间、纵轴流量(MB)、刻度网格、数据点与最新值气泡；沿用薄荷绿→青柠渐变、适配深浅主题；历史 GB 数据自动换算 MB 显示",
-    "督察增强：连接详情新增「传输的信息·收发样本」，可切换可打印文本/十六进制；TCP 双向+DNS 采样，私有 TCP/HTTP/DNS 可看到真实字段，HTTPS 仍标注加密不可见",
-    "督察增强：定位/通讯录/相册敏感请求高亮染色+标签，顶部统计卡新增「敏感访问」计数，基于域名+内容特征识别；数据仅本机、不上传"
+    "新增首页并设为默认首页：顶部 3D 车辆卡片、紧凑流量小卡、快捷操作、耳机/督察状态与常用工具一屏直达",
+    "车辆从「我的」移至首页：3D 车模支持拖动旋转、翻转换面，点击进入 3D 详情舞台；开门/车窗/天窗/锁车状态实时联动",
+    "首页流量精简为紧凑小卡片：仅展示平台、账号、剩余流量、有效期与本次消耗，不占大屏",
+    "用量趋势纵轴修正：改为相邻两次记录的实际消耗差值（本次打开 0，下次消耗 20MB 即画在 20）",
+    "修复升级失败后「重试更新」按钮置灰无法点击；所有 Tab 支持左右滑动切换页面"
   ]
 }
