@@ -1,20 +1,19 @@
 {
-  "versionCode": 71,
-  "versionName": "3.29.0",
+  "versionCode": 70,
+  "versionName": "3.28.0",
   "size": "3.9 MB",
-  "md5": "0c4e2bd0ed0863e2670428a97c9528d6",
-  "downloadUrl": "https://wang559.github.io/liuliang-update/liuliang-monitor-71.apk",
+  "md5": "95eb804cbf05159481eccfe841b773d1",
+  "downloadUrl": "https://wang559.github.io/liuliang-update/liuliang-monitor-70.apk",
   "downloadUrls": [
-    "https://wang559.github.io/liuliang-update/liuliang-monitor-71.apk",
-    "https://cdn.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-71.apk",
-    "https://fastly.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-71.apk",
-    "https://gcore.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-71.apk",
+    "https://wang559.github.io/liuliang-update/liuliang-monitor-70.apk",
+    "https://cdn.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-70.apk",
+    "https://fastly.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-70.apk",
+    "https://gcore.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-70.apk",
     "https://wang559.github.io/liuliang-update/liuliang-monitor.apk"
   ],
   "changelog": [
-    "全新「科技感·精密仪器」界面：座舱深色 / 清透浅色双主题，细线框、准星角标、等宽读数、网格底纹与电光青点缀",
-    "首页重构：系统状态头（大日期/问候/在线脉冲）＋车辆状态卡＋环形流量仪表＋8 宫格快捷控制矩阵＋耳机/督察状态卡",
-    "流量页改为环形仪表与分段条，趋势图、我的页档案头、耳机/督察/车况详情/绑定流程及全部弹层统一重绘",
-    "修复浅色主题下部分选中态与徽标文字对比度问题；覆盖安装即可升级"
+    "修复全面屏返回手势问题：在车辆状态页等子页面返回时，先关闭当前页面回到上一级，不再直接退出 App",
+    "系统返回键统一管理：车辆详情、绑定流程、解绑确认、车图选择、添加/切换流量卡、耳机按键配置、督察详情、主题、更新弹窗等子页面均支持逐级返回",
+    "软键盘打开时首次返回先收起键盘；所有子页面关闭后再次返回才退出 App；覆盖安装即可升级"
   ]
 }
