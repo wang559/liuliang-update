@@ -1,20 +1,20 @@
 {
-  "versionCode": 71,
-  "versionName": "3.29.0",
+  "versionCode": 72,
+  "versionName": "3.30.0",
   "size": "3.9 MB",
-  "md5": "b1efcd29f58beffbf08be37cd263f51e",
-  "downloadUrl": "https://wang559.github.io/liuliang-update/liuliang-monitor-71.apk",
+  "md5": "f15c1820c33c63ef8ed55e5eb3d4bb2e",
+  "downloadUrl": "https://wang559.github.io/liuliang-update/liuliang-monitor-72.apk",
   "downloadUrls": [
-    "https://wang559.github.io/liuliang-update/liuliang-monitor-71.apk",
-    "https://cdn.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-71.apk",
-    "https://fastly.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-71.apk",
-    "https://gcore.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-71.apk",
+    "https://wang559.github.io/liuliang-update/liuliang-monitor-72.apk",
+    "https://cdn.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-72.apk",
+    "https://fastly.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-72.apk",
+    "https://gcore.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-72.apk",
     "https://wang559.github.io/liuliang-update/liuliang-monitor.apk"
   ],
   "changelog": [
-    "督察页「实时输出」升级为双列瀑布流卡片流，最新上传事件置顶展示，单屏可看更多事件",
-    "卡片分层显示：时间 / 协议 / 上传字节，应用名与敏感权限标签（定位·通讯录·相册），目标域名与 IP:端口，HTTP 明文正文或 HTTPS 加密说明",
-    "两列高度自动平衡；新事件高亮滑入，同事件补全明文后原地更新，超过 80 条自动裁掉最旧卡片",
-    "空状态与说明文案同步适配，座舱深色 / 清透浅色双主题均正常显示；覆盖安装即可升级"
+    "督察「实时输出」改为黑颗粒终端流：单行滚动输出，每条上传事件压成一行等宽终端日志，最新事件在底部自动贴底滚动",
+    "新事件逐字符打印（带闪烁块光标，约 15ms/字，积压时自动加速），明文补全后原地刷新高亮",
+    "终端面板黑底叠加动态胶片颗粒、CRT 扫描线与暗角，荧光绿文字分层显示时间/协议/应用/敏感权限/上传字节/域名/IP:端口/正文",
+    "点按任意一行打开连接详情；超过 80 行自动裁掉最旧记录，清空与空状态均为终端提示符风格，深浅主题通用"
   ]
 }
