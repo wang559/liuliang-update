@@ -1,19 +1,20 @@
 {
-  "versionCode": 70,
-  "versionName": "3.28.0",
+  "versionCode": 71,
+  "versionName": "3.29.0",
   "size": "3.9 MB",
-  "md5": "95eb804cbf05159481eccfe841b773d1",
-  "downloadUrl": "https://wang559.github.io/liuliang-update/liuliang-monitor-70.apk",
+  "md5": "b1efcd29f58beffbf08be37cd263f51e",
+  "downloadUrl": "https://wang559.github.io/liuliang-update/liuliang-monitor-71.apk",
   "downloadUrls": [
-    "https://wang559.github.io/liuliang-update/liuliang-monitor-70.apk",
-    "https://cdn.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-70.apk",
-    "https://fastly.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-70.apk",
-    "https://gcore.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-70.apk",
+    "https://wang559.github.io/liuliang-update/liuliang-monitor-71.apk",
+    "https://cdn.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-71.apk",
+    "https://fastly.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-71.apk",
+    "https://gcore.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-71.apk",
     "https://wang559.github.io/liuliang-update/liuliang-monitor.apk"
   ],
   "changelog": [
-    "修复全面屏返回手势问题：在车辆状态页等子页面返回时，先关闭当前页面回到上一级，不再直接退出 App",
-    "系统返回键统一管理：车辆详情、绑定流程、解绑确认、车图选择、添加/切换流量卡、耳机按键配置、督察详情、主题、更新弹窗等子页面均支持逐级返回",
-    "软键盘打开时首次返回先收起键盘；所有子页面关闭后再次返回才退出 App；覆盖安装即可升级"
+    "督察页「实时输出」升级为双列瀑布流卡片流，最新上传事件置顶展示，单屏可看更多事件",
+    "卡片分层显示：时间 / 协议 / 上传字节，应用名与敏感权限标签（定位·通讯录·相册），目标域名与 IP:端口，HTTP 明文正文或 HTTPS 加密说明",
+    "两列高度自动平衡；新事件高亮滑入，同事件补全明文后原地更新，超过 80 条自动裁掉最旧卡片",
+    "空状态与说明文案同步适配，座舱深色 / 清透浅色双主题均正常显示；覆盖安装即可升级"
   ]
 }
