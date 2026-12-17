@@ -1,20 +1,20 @@
 {
-  "versionCode": 72,
-  "versionName": "3.30.0",
+  "versionCode": 73,
+  "versionName": "3.31.0",
   "size": "3.9 MB",
-  "md5": "f15c1820c33c63ef8ed55e5eb3d4bb2e",
-  "downloadUrl": "https://wang559.github.io/liuliang-update/liuliang-monitor-72.apk",
+  "md5": "d40a493ba448b92573134f2fa191fc70",
+  "downloadUrl": "https://wang559.github.io/liuliang-update/liuliang-monitor-73.apk",
   "downloadUrls": [
-    "https://wang559.github.io/liuliang-update/liuliang-monitor-72.apk",
-    "https://cdn.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-72.apk",
-    "https://fastly.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-72.apk",
-    "https://gcore.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-72.apk",
+    "https://wang559.github.io/liuliang-update/liuliang-monitor-73.apk",
+    "https://cdn.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-73.apk",
+    "https://fastly.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-73.apk",
+    "https://gcore.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-73.apk",
     "https://wang559.github.io/liuliang-update/liuliang-monitor.apk"
   ],
   "changelog": [
-    "督察「实时输出」改为黑颗粒终端流：单行滚动输出，每条上传事件压成一行等宽终端日志，最新事件在底部自动贴底滚动",
-    "新事件逐字符打印（带闪烁块光标，约 15ms/字，积压时自动加速），明文补全后原地刷新高亮",
-    "终端面板黑底叠加动态胶片颗粒、CRT 扫描线与暗角，荧光绿文字分层显示时间/协议/应用/敏感权限/上传字节/域名/IP:端口/正文",
-    "点按任意一行打开连接详情；超过 80 行自动裁掉最旧记录，清空与空状态均为终端提示符风格，深浅主题通用"
+    "督察「实时输出」改为倒序终端流：最新上传事件固定在最上方并逐字符打印，旧事件依次向下顶，自动滚动保持贴顶",
+    "实时流各列改为等宽固定列（时间/协议/圆点/应用名称/敏感标签/上传流量），应用名称显式左对齐并固定列宽，整行不再参差",
+    "新事件到达时在顶部逐字符打印并带闪烁光标，明文补全原地刷新高亮；超过 80 行自动从底部裁掉最旧记录",
+    "保留黑颗粒终端视觉、点按任意一行查看详情、清空与终端空状态，深浅主题通用"
   ]
 }
