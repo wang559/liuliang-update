@@ -1,20 +1,19 @@
 {
-  "versionCode": 67,
-  "versionName": "3.25.0",
+  "versionCode": 68,
+  "versionName": "3.26.0",
   "size": "3.9 MB",
-  "md5": "0aeb37084760f4e0b05e55b335a292ef",
-  "downloadUrl": "https://wang559.github.io/liuliang-update/liuliang-monitor-67.apk",
+  "md5": "e2e8afe7d7b1dbf1f7038ef0b98f0504",
+  "downloadUrl": "https://wang559.github.io/liuliang-update/liuliang-monitor-68.apk",
   "downloadUrls": [
-    "https://wang559.github.io/liuliang-update/liuliang-monitor-67.apk",
-    "https://cdn.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-67.apk",
-    "https://fastly.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-67.apk",
-    "https://gcore.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-67.apk",
+    "https://wang559.github.io/liuliang-update/liuliang-monitor-68.apk",
+    "https://cdn.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-68.apk",
+    "https://fastly.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-68.apk",
+    "https://gcore.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-68.apk",
     "https://wang559.github.io/liuliang-update/liuliang-monitor.apk"
   ],
   "changelog": [
-    "车况接口返回 -101 / 登录失效时明确提示「账号已掉线（可能在其他设备登录）」，首页与详情页提供「重新登录」入口，一键进入短信验证码登录并自动恢复车况",
-    "掉线时隐藏旧里程与锁车状态，避免误读缓存数据；重新登录成功后自动清除提示并刷新",
-    "首页与详情页车图支持自定义上传：点车图上的相机按钮，从相册选择图片或恢复默认；图片仅压缩保存在本机，不上传云端",
-    "保持车辆模块纯图片版，安装包约 3.9 MB，覆盖安装即可升级"
+    "修复车况页面全部显示「--」的问题：网关返回的驼峰字段（如 vehicleStatusInfo、remainOil）现正确解析，里程、油量、续航、温度、电量、胎压、门锁等数据正常显示",
+    "保留掉线识别与重新登录入口：多点登录 / -101 登录失效时提示已掉线并一键重新登录",
+    "保留车辆图片版与自定义车图上传功能，安装包约 3.9 MB，覆盖安装即可升级"
   ]
 }
