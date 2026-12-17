@@ -1,19 +1,19 @@
 {
-  "versionCode": 69,
-  "versionName": "3.27.0",
+  "versionCode": 70,
+  "versionName": "3.28.0",
   "size": "3.9 MB",
-  "md5": "a1b4678f01f01674d3c7c547cd9e7e83",
-  "downloadUrl": "https://wang559.github.io/liuliang-update/liuliang-monitor-69.apk",
+  "md5": "95eb804cbf05159481eccfe841b773d1",
+  "downloadUrl": "https://wang559.github.io/liuliang-update/liuliang-monitor-70.apk",
   "downloadUrls": [
-    "https://wang559.github.io/liuliang-update/liuliang-monitor-69.apk",
-    "https://cdn.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-69.apk",
-    "https://fastly.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-69.apk",
-    "https://gcore.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-69.apk",
+    "https://wang559.github.io/liuliang-update/liuliang-monitor-70.apk",
+    "https://cdn.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-70.apk",
+    "https://fastly.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-70.apk",
+    "https://gcore.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-70.apk",
     "https://wang559.github.io/liuliang-update/liuliang-monitor.apk"
   ],
   "changelog": [
-    "修复真机上左右滑动无法切换 Tab 的问题：为内容区设置 touch-action:pan-y，横向手势不再被 WebView 吞掉",
-    "全面屏手势适配：左右屏幕边缘各预留 28px 给系统「返回」手势，从边缘起滑不会误切 Tab，中间区域起滑正常切换",
-    "保持现有视觉与首页布局不变，安装包约 3.9 MB，覆盖安装即可升级"
+    "修复全面屏返回手势问题：在车辆状态页等子页面返回时，先关闭当前页面回到上一级，不再直接退出 App",
+    "系统返回键统一管理：车辆详情、绑定流程、解绑确认、车图选择、添加/切换流量卡、耳机按键配置、督察详情、主题、更新弹窗等子页面均支持逐级返回",
+    "软键盘打开时首次返回先收起键盘；所有子页面关闭后再次返回才退出 App；覆盖安装即可升级"
   ]
 }
