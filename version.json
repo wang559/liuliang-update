@@ -1,21 +1,20 @@
 {
-  "versionCode": 66,
-  "versionName": "3.24.0",
+  "versionCode": 67,
+  "versionName": "3.25.0",
   "size": "3.9 MB",
-  "md5": "32f6940cdaa714fa69589f22ecd4206a",
-  "downloadUrl": "https://wang559.github.io/liuliang-update/liuliang-monitor-66.apk",
+  "md5": "0aeb37084760f4e0b05e55b335a292ef",
+  "downloadUrl": "https://wang559.github.io/liuliang-update/liuliang-monitor-67.apk",
   "downloadUrls": [
-    "https://wang559.github.io/liuliang-update/liuliang-monitor-66.apk",
-    "https://cdn.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-66.apk",
-    "https://fastly.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-66.apk",
-    "https://gcore.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-66.apk",
+    "https://wang559.github.io/liuliang-update/liuliang-monitor-67.apk",
+    "https://cdn.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-67.apk",
+    "https://fastly.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-67.apk",
+    "https://gcore.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-67.apk",
     "https://wang559.github.io/liuliang-update/liuliang-monitor.apk"
   ],
   "changelog": [
-    "车辆模块改为图片版：彻底移除 3D 车模与相关资源，安装包由约 8.9 MB 降至约 3.9 MB",
-    "车图换为二代哈弗H6（蓝标、白色、左前45°）透明底车图，并缩小首页与详情页展示尺寸",
-    "车辆详情对标哈弗爱车页：车型与总里程、锁车状态胶囊、车图+车况标签、数据更新时间与刷新、远程控制四宫格、温度控制卡",
-    "下方保留车门车窗、胎压、动力与状态、空调舒适、告警、混动、位置等车况详情",
-    "远程控制与温度控制为只读状态展示（接口只读），点击提示前往长城汽车 App 操作；覆盖安装即可升级"
+    "车况接口返回 -101 / 登录失效时明确提示「账号已掉线（可能在其他设备登录）」，首页与详情页提供「重新登录」入口，一键进入短信验证码登录并自动恢复车况",
+    "掉线时隐藏旧里程与锁车状态，避免误读缓存数据；重新登录成功后自动清除提示并刷新",
+    "首页与详情页车图支持自定义上传：点车图上的相机按钮，从相册选择图片或恢复默认；图片仅压缩保存在本机，不上传云端",
+    "保持车辆模块纯图片版，安装包约 3.9 MB，覆盖安装即可升级"
   ]
 }
