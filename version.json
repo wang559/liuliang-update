@@ -1,20 +1,19 @@
 {
-  "versionCode": 73,
-  "versionName": "3.31.0",
+  "versionCode": 74,
+  "versionName": "3.32.0",
   "size": "3.9 MB",
-  "md5": "d40a493ba448b92573134f2fa191fc70",
-  "downloadUrl": "https://wang559.github.io/liuliang-update/liuliang-monitor-73.apk",
+  "md5": "8772f0a1357f86e9282bbaf6f5f502dc",
+  "downloadUrl": "https://wang559.github.io/liuliang-update/liuliang-monitor-74.apk",
   "downloadUrls": [
-    "https://wang559.github.io/liuliang-update/liuliang-monitor-73.apk",
-    "https://cdn.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-73.apk",
-    "https://fastly.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-73.apk",
-    "https://gcore.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-73.apk",
+    "https://wang559.github.io/liuliang-update/liuliang-monitor-74.apk",
+    "https://cdn.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-74.apk",
+    "https://fastly.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-74.apk",
+    "https://gcore.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-74.apk",
     "https://wang559.github.io/liuliang-update/liuliang-monitor.apk"
   ],
   "changelog": [
-    "督察「实时输出」改为倒序终端流：最新上传事件固定在最上方并逐字符打印，旧事件依次向下顶，自动滚动保持贴顶",
-    "实时流各列改为等宽固定列（时间/协议/圆点/应用名称/敏感标签/上传流量），应用名称显式左对齐并固定列宽，整行不再参差",
-    "新事件到达时在顶部逐字符打印并带闪烁光标，明文补全原地刷新高亮；超过 80 行自动从底部裁掉最旧记录",
-    "保留黑颗粒终端视觉、点按任意一行查看详情、清空与终端空状态，深浅主题通用"
+    "耳机连接成功后状态栏推送「耳机已连接」通知：显示设备名，点按可直接进入 App 耳机页",
+    "通知 6 秒后自动收起，不常驻状态栏；兼容 SPP / BLE 两种耳机私有协议连接",
+    "Android 13+ 首次连接会申请通知权限，拒绝授权不影响耳机正常连接与控制"
   ]
 }
