@@ -1,19 +1,19 @@
 {
-  "versionCode": 75,
-  "versionName": "3.33.0",
+  "versionCode": 76,
+  "versionName": "3.34.0",
   "size": "3.9 MB",
-  "md5": "959aa3b09bbb5c58add2ddc8f051dc5f",
-  "downloadUrl": "https://wang559.github.io/liuliang-update/liuliang-monitor-75.apk",
+  "md5": "70bebae718ff4a245c1e8c77a0c9f602",
+  "downloadUrl": "https://wang559.github.io/liuliang-update/liuliang-monitor-76.apk",
   "downloadUrls": [
-    "https://wang559.github.io/liuliang-update/liuliang-monitor-75.apk",
-    "https://cdn.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-75.apk",
-    "https://fastly.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-75.apk",
-    "https://gcore.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-75.apk",
+    "https://wang559.github.io/liuliang-update/liuliang-monitor-76.apk",
+    "https://cdn.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-76.apk",
+    "https://fastly.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-76.apk",
+    "https://gcore.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-76.apk",
     "https://wang559.github.io/liuliang-update/liuliang-monitor.apk"
   ],
   "changelog": [
-    "耳机连接通知改为系统蓝牙广播触发：无需打开 App，连上耳机即推送「耳机已连接」，6 秒后自动收起",
-    "复用小组件已有的连接状态监听，识别 EDIFIER / FitBuds 耳机后通知，避免误报其他蓝牙设备",
-    "通知点击可进入 App 耳机页；新增短时间去重，避免广播与插件同时触发造成重复提示"
+    "耳机页新增「游戏模式」一键开关：连接后自动读取状态，点击即切低延迟（CMD 0x08 查询 / 0x09 设置，兼容明文与 XOR 0xA5）",
+    "督察「实时输出」顺序修复：新事件立即整行渲染并置顶，旧事件依次下移，消除顶部空行与排队错位，逐字符打印改为 CSS 动画保留黑颗粒观感",
+    "游戏状态与降噪状态相互独立，互不干扰；设备不响应时显示「未开放，可用触控键切换」不误报"
   ]
 }
