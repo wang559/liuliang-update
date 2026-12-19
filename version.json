@@ -1,19 +1,19 @@
 {
-  "versionCode": 74,
-  "versionName": "3.32.0",
+  "versionCode": 75,
+  "versionName": "3.33.0",
   "size": "3.9 MB",
-  "md5": "8772f0a1357f86e9282bbaf6f5f502dc",
-  "downloadUrl": "https://wang559.github.io/liuliang-update/liuliang-monitor-74.apk",
+  "md5": "959aa3b09bbb5c58add2ddc8f051dc5f",
+  "downloadUrl": "https://wang559.github.io/liuliang-update/liuliang-monitor-75.apk",
   "downloadUrls": [
-    "https://wang559.github.io/liuliang-update/liuliang-monitor-74.apk",
-    "https://cdn.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-74.apk",
-    "https://fastly.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-74.apk",
-    "https://gcore.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-74.apk",
+    "https://wang559.github.io/liuliang-update/liuliang-monitor-75.apk",
+    "https://cdn.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-75.apk",
+    "https://fastly.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-75.apk",
+    "https://gcore.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-75.apk",
     "https://wang559.github.io/liuliang-update/liuliang-monitor.apk"
   ],
   "changelog": [
-    "耳机连接成功后状态栏推送「耳机已连接」通知：显示设备名，点按可直接进入 App 耳机页",
-    "通知 6 秒后自动收起，不常驻状态栏；兼容 SPP / BLE 两种耳机私有协议连接",
-    "Android 13+ 首次连接会申请通知权限，拒绝授权不影响耳机正常连接与控制"
+    "耳机连接通知改为系统蓝牙广播触发：无需打开 App，连上耳机即推送「耳机已连接」，6 秒后自动收起",
+    "复用小组件已有的连接状态监听，识别 EDIFIER / FitBuds 耳机后通知，避免误报其他蓝牙设备",
+    "通知点击可进入 App 耳机页；新增短时间去重，避免广播与插件同时触发造成重复提示"
   ]
 }
