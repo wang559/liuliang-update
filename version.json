@@ -1,19 +1,20 @@
 {
-  "versionCode": 77,
-  "versionName": "3.35.0",
+  "versionCode": 78,
+  "versionName": "3.36.0",
   "size": "3.9 MB",
-  "md5": "c1bdd718f0603e7e7464301d8b0130c2",
-  "downloadUrl": "https://wang559.github.io/liuliang-update/liuliang-monitor-77.apk",
+  "md5": "31988fb6da7de3f1568d0e496aa02a4a",
+  "downloadUrl": "https://wang559.github.io/liuliang-update/liuliang-monitor-78.apk",
   "downloadUrls": [
-    "https://wang559.github.io/liuliang-update/liuliang-monitor-77.apk",
-    "https://cdn.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-77.apk",
-    "https://fastly.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-77.apk",
-    "https://gcore.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-77.apk",
+    "https://wang559.github.io/liuliang-update/liuliang-monitor-78.apk",
+    "https://cdn.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-78.apk",
+    "https://fastly.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-78.apk",
+    "https://gcore.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-78.apk",
     "https://wang559.github.io/liuliang-update/liuliang-monitor.apk"
   ],
   "changelog": [
-    "全新双主题风格，可一键切换：「浅色米家」清爽白底卡片 + 米家蓝绿橙点缀，「深色科技」墨蓝渐变底 + 青蓝点缀，覆盖全部页面",
-    "两套主题在「我的」页主题选择中切换，选择自动记忆，重进 App 保持上次风格",
-    "深色科技主题采用悬浮卡片与层次阴影，浅色米家主题采用柔和留白与明亮配色，视觉更统一精致"
+    "全新「琥珀熔岩」主题上线，主题选择新增第 7 套配色：深棕底 + 橙金渐变，质感沉稳大气",
+    "品牌 Logo 升级为琥珀熔岩配色：保留极光方环图形，深棕底 + 橙金渐变环 + 发光节点，桌面图标与通知图标同步更新",
+    "全局品牌文案统一为「方寸台」：方寸台督察、小组件引导等文案整体呼应品牌",
+    "桌面小组件支持琥珀熔岩主题配色，随 App 主题同步切换"
   ]
 }
