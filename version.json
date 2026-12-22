@@ -1,20 +1,21 @@
 {
-  "versionCode": 78,
-  "versionName": "3.36.0",
+  "versionCode": 79,
+  "versionName": "3.36.1",
   "size": "3.9 MB",
-  "md5": "31988fb6da7de3f1568d0e496aa02a4a",
-  "downloadUrl": "https://wang559.github.io/liuliang-update/liuliang-monitor-78.apk",
+  "md5": "4043ea6cadc381730249ead3fe0cbcbb",
+  "downloadUrl": "https://wang559.github.io/liuliang-update/liuliang-monitor-79.apk",
   "downloadUrls": [
-    "https://wang559.github.io/liuliang-update/liuliang-monitor-78.apk",
-    "https://cdn.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-78.apk",
-    "https://fastly.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-78.apk",
-    "https://gcore.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-78.apk",
+    "https://wang559.github.io/liuliang-update/liuliang-monitor-79.apk",
+    "https://cdn.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-79.apk",
+    "https://fastly.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-79.apk",
+    "https://gcore.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-79.apk",
     "https://wang559.github.io/liuliang-update/liuliang-monitor.apk"
   ],
   "changelog": [
-    "全新「琥珀熔岩」主题上线，主题选择新增第 7 套配色：深棕底 + 橙金渐变，质感沉稳大气",
-    "品牌 Logo 升级为琥珀熔岩配色：保留极光方环图形，深棕底 + 橙金渐变环 + 发光节点，桌面图标与通知图标同步更新",
-    "全局品牌文案统一为「方寸台」：方寸台督察、小组件引导等文案整体呼应品牌",
-    "桌面小组件支持琥珀熔岩主题配色，随 App 主题同步切换"
+    "界面整体重做：全新设计语言与组件体系，层级更清晰、留白更克制，首页 / 流量 / 耳机 / 督察 / 我的 五页统一视觉",
+    "车辆与耳机合并为设备模块：一张卡片内切换「车辆 / 耳机」，耳机实时电量与降噪状态直接可见",
+    "7 套主题全面适配新界面：深色科技、霓虹赛博、浅色米家、活力橙、森野青、暗夜鎏金、琥珀暖岩，切换即时生效",
+    "新增全面屏手势：左右边缘滑动返回 / 前进、底部上滑回首页、顶部下拉刷新；设备卡、流量卡、降噪模式、督察筛选、我的分组均支持横滑切换",
+    "补充仪表弧线、趋势曲线、电量充能、督察终端等动效反馈，并遵循系统「减弱动态效果」设置"
   ]
 }
