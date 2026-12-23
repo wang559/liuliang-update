@@ -1,21 +1,21 @@
 {
-  "versionCode": 79,
-  "versionName": "3.36.1",
-  "size": "3.9 MB",
-  "md5": "4043ea6cadc381730249ead3fe0cbcbb",
-  "downloadUrl": "https://wang559.github.io/liuliang-update/liuliang-monitor-79.apk",
+  "versionCode": 80,
+  "versionName": "3.36.2",
+  "size": "3.5 MB",
+  "md5": "e3a17f38cf45d958293f69501826b5cc",
+  "downloadUrl": "https://wang559.github.io/liuliang-update/liuliang-monitor-80.apk",
   "downloadUrls": [
-    "https://wang559.github.io/liuliang-update/liuliang-monitor-79.apk",
-    "https://cdn.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-79.apk",
-    "https://fastly.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-79.apk",
-    "https://gcore.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-79.apk",
+    "https://wang559.github.io/liuliang-update/liuliang-monitor-80.apk",
+    "https://cdn.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-80.apk",
+    "https://fastly.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-80.apk",
+    "https://gcore.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-80.apk",
     "https://wang559.github.io/liuliang-update/liuliang-monitor.apk"
   ],
   "changelog": [
-    "界面整体重做：全新设计语言与组件体系，层级更清晰、留白更克制，首页 / 流量 / 耳机 / 督察 / 我的 五页统一视觉",
-    "车辆与耳机合并为设备模块：一张卡片内切换「车辆 / 耳机」，耳机实时电量与降噪状态直接可见",
-    "7 套主题全面适配新界面：深色科技、霓虹赛博、浅色米家、活力橙、森野青、暗夜鎏金、琥珀暖岩，切换即时生效",
-    "新增全面屏手势：左右边缘滑动返回 / 前进、底部上滑回首页、顶部下拉刷新；设备卡、流量卡、降噪模式、督察筛选、我的分组均支持横滑切换",
-    "补充仪表弧线、趋势曲线、电量充能、督察终端等动效反馈，并遵循系统「减弱动态效果」设置"
+    "视觉按飞牛 App 设计语言 1:1 还原：浅灰底 #F3F3F3 + 淡蓝渐变头一体无缝 #C7D6F5、纯白圆角大卡、彩色饱满大圆角图标（图案约 67% 占比 + 顶部高光）",
+    "默认主题「飞牛蓝白」全面对齐：图标色板、卡片圆角、三圆环蓝 #2B7BFF、底部黑色实心/空心 tab（靠填充区分选中），清理绿/紫杂色残留，督察统一琥珀金呼应品牌",
+    "「我的」页收敛为正常设置页：账号卡 + 偏好设置 / 隐私与安全 / 关于三组白卡，去掉编辑态内容；流量卡、车辆等业务入口仍保留在首页",
+    "圆形头像升级为方寸台曜石黑琥珀金极光方环 Logo；督察沉浸页标题对比度与底部留白修复，控制台日志自适应撑满",
+    "保留全部既有功能与 5 个 tab，未删减任何功能入口"
   ]
 }
