@@ -1,20 +1,20 @@
 {
-  "versionCode": 82,
-  "versionName": "3.36.4",
+  "versionCode": 83,
+  "versionName": "3.36.5",
   "size": "3.5 MB",
-  "md5": "9b39ac8481666104aa940e2fe6233f9d",
-  "downloadUrl": "https://wang559.github.io/liuliang-update/liuliang-monitor-82.apk",
+  "md5": "f6cc5d354974a8223cc3aff2845e74e7",
+  "downloadUrl": "https://wang559.github.io/liuliang-update/liuliang-monitor-83.apk",
   "downloadUrls": [
-    "https://wang559.github.io/liuliang-update/liuliang-monitor-82.apk",
-    "https://cdn.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-82.apk",
-    "https://fastly.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-82.apk",
-    "https://gcore.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-82.apk",
+    "https://wang559.github.io/liuliang-update/liuliang-monitor-83.apk",
+    "https://cdn.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-83.apk",
+    "https://fastly.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-83.apk",
+    "https://gcore.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-83.apk",
     "https://wang559.github.io/liuliang-update/liuliang-monitor.apk"
   ],
   "changelog": [
-    "修复真机深浅混杂问题：首页/设备/我的三 tab 与底部导航主壳与主题彻底解耦，恒为飞牛浅色 1:1 呈现，杜绝「浅色渐变头 + 深色底 + 深浅卡片混杂 + 我的页双标题 + 深色底栏」",
-    "存量深色主题一次性自动归位 fnos，状态栏同步改为深色图标，与浅色头一致；已主动切换深色主题的用户保留选择但主壳仍恒定浅色",
-    "修复「关于方寸台」副标题写死旧版本号问题，改为动态绑定 APP_VERSION_NAME，消除版本漂移",
-    "发布前完成真机场景全量自动化测试（34/34 PASS）：覆盖深色残留、三 tab 渲染、全部首页图标路由、高级设置展开/返回、主题弹层、通知开关、搜索刷新与零 JS 报错"
+    "全面屏铺满：三个主 tab 顶部渐变头与主题解耦恒生效，从 y=0 铺满状态栏后方、左右到边，消除顶部与左右留白",
+    "移除虚构文案：删除首页「基础版 / 局域网连接」与「我的」页账号卡「基础版 · 局域网连接」，方寸台无此功能，不再照搬渲染图虚构状态",
+    "底部导航安全区：tabbar 高度改为 calc(72px + safe-bottom) 并加大底部内边距，tab 图标文字整体上抬，彻底避开系统手势条，不再被遮挡",
+    "发布前完成真机安全区全量自动化测试（43/43 PASS）：覆盖到顶到边、无虚构文案、tab 安全区与手势条留白、原有路由与交互，零 JS 报错"
   ]
 }
