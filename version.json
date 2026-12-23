@@ -1,20 +1,19 @@
 {
-  "versionCode": 83,
-  "versionName": "3.36.5",
+  "versionCode": 84,
+  "versionName": "3.36.6",
   "size": "3.5 MB",
-  "md5": "f6cc5d354974a8223cc3aff2845e74e7",
-  "downloadUrl": "https://wang559.github.io/liuliang-update/liuliang-monitor-83.apk",
+  "md5": "d4a8b71ba1d84c3863064d7e577a5e95",
+  "downloadUrl": "https://wang559.github.io/liuliang-update/liuliang-monitor-84.apk",
   "downloadUrls": [
-    "https://wang559.github.io/liuliang-update/liuliang-monitor-83.apk",
-    "https://cdn.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-83.apk",
-    "https://fastly.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-83.apk",
-    "https://gcore.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-83.apk",
+    "https://wang559.github.io/liuliang-update/liuliang-monitor-84.apk",
+    "https://cdn.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-84.apk",
+    "https://fastly.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-84.apk",
+    "https://gcore.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-84.apk",
     "https://wang559.github.io/liuliang-update/liuliang-monitor.apk"
   ],
   "changelog": [
-    "全面屏铺满：三个主 tab 顶部渐变头与主题解耦恒生效，从 y=0 铺满状态栏后方、左右到边，消除顶部与左右留白",
-    "移除虚构文案：删除首页「基础版 / 局域网连接」与「我的」页账号卡「基础版 · 局域网连接」，方寸台无此功能，不再照搬渲染图虚构状态",
-    "底部导航安全区：tabbar 高度改为 calc(72px + safe-bottom) 并加大底部内边距，tab 图标文字整体上抬，彻底避开系统手势条，不再被遮挡",
-    "发布前完成真机安全区全量自动化测试（43/43 PASS）：覆盖到顶到边、无虚构文案、tab 安全区与手势条留白、原有路由与交互，零 JS 报错"
+    "全 6 页统一飞牛淡蓝渐变头：流量、耳机、隐私督察三页由旧版 .fn-pagehead（FANG CUN TAI 小标签 + 旧渐变 + y=-6 不到顶）统一为飞牛淡蓝渐变头，y=0 铺满状态栏后方、左右到边、纯 22px 大标题，与首页/设备/我的完全一致",
+    "底部导航安全区、全屏铺满、移除虚构「局域网连接」文案在全部 6 页恒生效；高级设置收纳面板入口与返回正常，既有功能零删减",
+    "发布前完成真机安全区全量自动化测试（62/62 PASS）：覆盖全 6 页页头到顶到边、无旧标签、tab 安全区 92px、全部首页图标路由与交互、高级设置展开/返回，零 JS 报错"
   ]
 }
