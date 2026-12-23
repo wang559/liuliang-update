@@ -1,21 +1,20 @@
 {
-  "versionCode": 80,
-  "versionName": "3.36.2",
+  "versionCode": 81,
+  "versionName": "3.36.3",
   "size": "3.5 MB",
-  "md5": "e3a17f38cf45d958293f69501826b5cc",
-  "downloadUrl": "https://wang559.github.io/liuliang-update/liuliang-monitor-80.apk",
+  "md5": "516d2ec7e9f11cb6d696c0c475e94c07",
+  "downloadUrl": "https://wang559.github.io/liuliang-update/liuliang-monitor-81.apk",
   "downloadUrls": [
-    "https://wang559.github.io/liuliang-update/liuliang-monitor-80.apk",
-    "https://cdn.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-80.apk",
-    "https://fastly.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-80.apk",
-    "https://gcore.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-80.apk",
+    "https://wang559.github.io/liuliang-update/liuliang-monitor-81.apk",
+    "https://cdn.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-81.apk",
+    "https://fastly.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-81.apk",
+    "https://gcore.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-81.apk",
     "https://wang559.github.io/liuliang-update/liuliang-monitor.apk"
   ],
   "changelog": [
-    "视觉按飞牛 App 设计语言 1:1 还原：浅灰底 #F3F3F3 + 淡蓝渐变头一体无缝 #C7D6F5、纯白圆角大卡、彩色饱满大圆角图标（图案约 67% 占比 + 顶部高光）",
-    "默认主题「飞牛蓝白」全面对齐：图标色板、卡片圆角、三圆环蓝 #2B7BFF、底部黑色实心/空心 tab（靠填充区分选中），清理绿/紫杂色残留，督察统一琥珀金呼应品牌",
-    "「我的」页收敛为正常设置页：账号卡 + 偏好设置 / 隐私与安全 / 关于三组白卡，去掉编辑态内容；流量卡、车辆等业务入口仍保留在首页",
-    "圆形头像升级为方寸台曜石黑琥珀金极光方环 Logo；督察沉浸页标题对比度与底部留白修复，控制台日志自适应撑满",
-    "保留全部既有功能与 5 个 tab，未删减任何功能入口"
+    "按已通过的飞牛精细版渲染图做结构级落地：首页重排为圆形曜石黑琥珀金 Logo + 搜索胶囊 + 5 列 × 2 行彩色大图标（车辆/流量/耳机/督察/设置/资源监控/日志/应用中心/传输任务/更多）、资源监控白卡三圆环与三列小卡，图标内图案比例、色彩搭配、圆角、字体大小 1:1 对齐渲染图",
+    "底部 tab 收敛为 3 个黑色实心/空心 tab（首页 / 设备 / 我的），靠填充区分选中；新增「设备」页承载车辆与耳机中枢、流量查询与隐私督察入口",
+    "「我的」页改为正常设置视图：账号卡 + 偏好设置 / 设备与服务 / 关于三组白卡，原高级设置收纳保留可进，不再杂乱堆砌",
+    "首页圆环与小卡数据实时同步既有流量、套餐、车辆、耳机、督察状态；全部既有功能与业务入口完整保留，零删减"
   ]
 }
