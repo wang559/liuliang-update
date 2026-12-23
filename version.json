@@ -1,19 +1,19 @@
 {
-  "versionCode": 84,
-  "versionName": "3.36.6",
+  "versionCode": 85,
+  "versionName": "3.36.7",
   "size": "3.5 MB",
-  "md5": "d4a8b71ba1d84c3863064d7e577a5e95",
-  "downloadUrl": "https://wang559.github.io/liuliang-update/liuliang-monitor-84.apk",
+  "md5": "fa1b4e78e22e59daacda538b8218bf25",
+  "downloadUrl": "https://wang559.github.io/liuliang-update/liuliang-monitor-85.apk",
   "downloadUrls": [
-    "https://wang559.github.io/liuliang-update/liuliang-monitor-84.apk",
-    "https://cdn.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-84.apk",
-    "https://fastly.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-84.apk",
-    "https://gcore.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-84.apk",
+    "https://wang559.github.io/liuliang-update/liuliang-monitor-85.apk",
+    "https://cdn.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-85.apk",
+    "https://fastly.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-85.apk",
+    "https://gcore.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-85.apk",
     "https://wang559.github.io/liuliang-update/liuliang-monitor.apk"
   ],
   "changelog": [
-    "全 6 页统一飞牛淡蓝渐变头：流量、耳机、隐私督察三页由旧版 .fn-pagehead（FANG CUN TAI 小标签 + 旧渐变 + y=-6 不到顶）统一为飞牛淡蓝渐变头，y=0 铺满状态栏后方、左右到边、纯 22px 大标题，与首页/设备/我的完全一致",
-    "底部导航安全区、全屏铺满、移除虚构「局域网连接」文案在全部 6 页恒生效；高级设置收纳面板入口与返回正常，既有功能零删减",
-    "发布前完成真机安全区全量自动化测试（62/62 PASS）：覆盖全 6 页页头到顶到边、无旧标签、tab 安全区 92px、全部首页图标路由与交互、高级设置展开/返回，零 JS 报错"
+    "原生层修复底部黑边：逐像素核对真机四边后定位到 Android 手势导航栏在透明导航栏下强加的黑色对比度遮罩（scrim），将导航栏改为不透明纯白与白色 tabbar 融为一体，并补 windowBackground=#f3f3f3 兜底，彻底消除底部发黑渐变带",
+    "保持全 6 页统一飞牛淡蓝渐变头（y=0 铺满状态栏后方、左右到边、纯 22px 大标题）、全面屏铺满、底部导航安全区与移除虚构「局域网连接」文案",
+    "发布前完成真机安全区全量自动化测试（62/62 PASS）：覆盖全 6 页页头到顶到边、无旧标签、tab 安全区、全部首页图标路由与交互、高级设置展开/返回，零 JS 报错"
   ]
 }
