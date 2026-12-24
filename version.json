@@ -1,19 +1,19 @@
 {
-  "versionCode": 91,
-  "versionName": "3.37.3",
+  "versionCode": 92,
+  "versionName": "3.37.4",
   "size": "3.8 MB",
-  "md5": "b376d03d19428fd83c4b9c6d67377981",
-  "downloadUrl": "https://wang559.github.io/liuliang-update/liuliang-monitor-91.apk",
+  "md5": "f16e212e85af168a2461514d728ad2b5",
+  "downloadUrl": "https://wang559.github.io/liuliang-update/liuliang-monitor-92.apk",
   "downloadUrls": [
-    "https://wang559.github.io/liuliang-update/liuliang-monitor-91.apk",
-    "https://cdn.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-91.apk",
-    "https://fastly.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-91.apk",
-    "https://gcore.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-91.apk",
+    "https://wang559.github.io/liuliang-update/liuliang-monitor-92.apk",
+    "https://cdn.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-92.apk",
+    "https://fastly.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-92.apk",
+    "https://gcore.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-92.apk",
     "https://wang559.github.io/liuliang-update/liuliang-monitor.apk"
   ],
   "changelog": [
-    "修复桌面小组件真机载入报错：移除大数字上的 letterSpacing/includeFontPadding 兼容风险属性，强调线渐变改纯色圆角 drawable，解决部分 ROM 上「载入窗口小部件时出现错误」",
-    "收小整套圆角：外卡 28→20dp、底部操作行 24→14dp、按钮/胶囊/徽章 16→10dp、强调线 3dp 纯色，视觉更收敛",
-    "底部按钮改为纯文字：耳机 4×1 五档模式按钮与流量 4×2 四个操作项去掉图标、纯文字居中（当前态高亮底反白），同步清理 Provider 图标绑定代码"
+    "深度修复桌面小组件真机载入报错：定位到部分 ROM（vivo OriginOS 等）启动器进程 apply 时对纯 View 动态 setBackgroundResource 抛跨进程异常，将流量 4×2 与耳机 2×2 强调线由纯 View 改为 TextView 并移除动态背景设置，规避跨进程反射失败",
+    "新增 WidgetDiag 自检：在小组件更新时主动执行 RemoteViews.apply 并将异常写入 widget_diag.log，便于后续真机定位",
+    "保留 v3.37.3 已确认的 C/E 双主题、适中圆角与纯文字按钮设计"
   ]
 }
