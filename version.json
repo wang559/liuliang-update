@@ -1,19 +1,19 @@
 {
-  "versionCode": 89,
-  "versionName": "3.37.1",
-  "size": "3.6 MB",
-  "md5": "32d98235bf4376121934b2da584ee626",
-  "downloadUrl": "https://wang559.github.io/liuliang-update/liuliang-monitor-89.apk",
+  "versionCode": 90,
+  "versionName": "3.37.2",
+  "size": "3.8 MB",
+  "md5": "5f1a15f344c2af8f623e7585dc5fe834",
+  "downloadUrl": "https://wang559.github.io/liuliang-update/liuliang-monitor-90.apk",
   "downloadUrls": [
-    "https://wang559.github.io/liuliang-update/liuliang-monitor-89.apk",
-    "https://cdn.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-89.apk",
-    "https://fastly.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-89.apk",
-    "https://gcore.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-89.apk",
+    "https://wang559.github.io/liuliang-update/liuliang-monitor-90.apk",
+    "https://cdn.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-90.apk",
+    "https://fastly.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-90.apk",
+    "https://gcore.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-90.apk",
     "https://wang559.github.io/liuliang-update/liuliang-monitor.apk"
   ],
   "changelog": [
-    "桌面小组件按明暗主题切换两套新皮肤：浅色主题（飞牛蓝白/浅色米家）→方案C通透毛玻璃，深色主题（其余7套）→方案E曜石深空，切换主题自动换肤",
-    "三张主卡 1:1 重排布局：流量4×2超大数字+短强调线+SIM插画+底部4图标操作行；耳机2×2三路电量；耳机4×1去左上角100%改线性图标模式条；新增16套C/E渐变drawable与14个线性图标/SIM插画",
-    "参考物料放大整套圆角：外卡28dp饱满大圆角、底部操作行24dp胶囊、按钮/徽章16dp全圆角，宽条/列表/全景台公共drawable同步统一"
+    "桌面图标 Logo 精细化打磨：保留曜石黑 + 白色「方寸」C 形环 + 橙色数据节点识别符号，图形几何与比例完全不变",
+    "底色升级为带一丝蓝调的曜石渐变，加柔和顶光与内描边；白环加近纯白微渐变与柔和投影更立体；橙点收紧光晕并加高光点，更锐利通透",
+    "同步更新圆角方/圆形/自适应背景与前景共 20 张 mipmap 资源，覆盖 mdpi~xxxhdpi 全分辨率"
   ]
 }
