@@ -1,19 +1,19 @@
 {
-  "versionCode": 90,
-  "versionName": "3.37.2",
+  "versionCode": 91,
+  "versionName": "3.37.3",
   "size": "3.8 MB",
-  "md5": "5f1a15f344c2af8f623e7585dc5fe834",
-  "downloadUrl": "https://wang559.github.io/liuliang-update/liuliang-monitor-90.apk",
+  "md5": "b376d03d19428fd83c4b9c6d67377981",
+  "downloadUrl": "https://wang559.github.io/liuliang-update/liuliang-monitor-91.apk",
   "downloadUrls": [
-    "https://wang559.github.io/liuliang-update/liuliang-monitor-90.apk",
-    "https://cdn.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-90.apk",
-    "https://fastly.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-90.apk",
-    "https://gcore.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-90.apk",
+    "https://wang559.github.io/liuliang-update/liuliang-monitor-91.apk",
+    "https://cdn.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-91.apk",
+    "https://fastly.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-91.apk",
+    "https://gcore.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-91.apk",
     "https://wang559.github.io/liuliang-update/liuliang-monitor.apk"
   ],
   "changelog": [
-    "桌面图标 Logo 精细化打磨：保留曜石黑 + 白色「方寸」C 形环 + 橙色数据节点识别符号，图形几何与比例完全不变",
-    "底色升级为带一丝蓝调的曜石渐变，加柔和顶光与内描边；白环加近纯白微渐变与柔和投影更立体；橙点收紧光晕并加高光点，更锐利通透",
-    "同步更新圆角方/圆形/自适应背景与前景共 20 张 mipmap 资源，覆盖 mdpi~xxxhdpi 全分辨率"
+    "修复桌面小组件真机载入报错：移除大数字上的 letterSpacing/includeFontPadding 兼容风险属性，强调线渐变改纯色圆角 drawable，解决部分 ROM 上「载入窗口小部件时出现错误」",
+    "收小整套圆角：外卡 28→20dp、底部操作行 24→14dp、按钮/胶囊/徽章 16→10dp、强调线 3dp 纯色，视觉更收敛",
+    "底部按钮改为纯文字：耳机 4×1 五档模式按钮与流量 4×2 四个操作项去掉图标、纯文字居中（当前态高亮底反白），同步清理 Provider 图标绑定代码"
   ]
 }
