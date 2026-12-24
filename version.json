@@ -1,19 +1,19 @@
 {
-  "versionCode": 85,
-  "versionName": "3.36.7",
+  "versionCode": 86,
+  "versionName": "3.36.8",
   "size": "3.5 MB",
-  "md5": "fa1b4e78e22e59daacda538b8218bf25",
-  "downloadUrl": "https://wang559.github.io/liuliang-update/liuliang-monitor-85.apk",
+  "md5": "e5be823b16d91a23c0cb842ba64e8a4c",
+  "downloadUrl": "https://wang559.github.io/liuliang-update/liuliang-monitor-86.apk",
   "downloadUrls": [
-    "https://wang559.github.io/liuliang-update/liuliang-monitor-85.apk",
-    "https://cdn.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-85.apk",
-    "https://fastly.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-85.apk",
-    "https://gcore.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-85.apk",
+    "https://wang559.github.io/liuliang-update/liuliang-monitor-86.apk",
+    "https://cdn.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-86.apk",
+    "https://fastly.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-86.apk",
+    "https://gcore.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-86.apk",
     "https://wang559.github.io/liuliang-update/liuliang-monitor.apk"
   ],
   "changelog": [
-    "原生层修复底部黑边：逐像素核对真机四边后定位到 Android 手势导航栏在透明导航栏下强加的黑色对比度遮罩（scrim），将导航栏改为不透明纯白与白色 tabbar 融为一体，并补 windowBackground=#f3f3f3 兜底，彻底消除底部发黑渐变带",
-    "保持全 6 页统一飞牛淡蓝渐变头（y=0 铺满状态栏后方、左右到边、纯 22px 大标题）、全面屏铺满、底部导航安全区与移除虚构「局域网连接」文案",
-    "发布前完成真机安全区全量自动化测试（62/62 PASS）：覆盖全 6 页页头到顶到边、无旧标签、tab 安全区、全部首页图标路由与交互、高级设置展开/返回，零 JS 报错"
+    "按已确认《全页面全面屏渲染》1:1 精修全页面视觉：全 6 页统一 5 段淡蓝渐变头色阶（#C7D6F5→#F3F3F3），首页头部与图标区拼接成同一条连续渐变，消除渐变提前收尾",
+    "全页面统一 16px 内容边距（首页资源监控卡、系统卡、我的设置卡、分组标题），与渲染稿对齐，消除左右边距不齐",
+    "保持全面屏到顶到边、底部纯白三 tab 安全区、原生消除底部黑边、移除虚构「局域网连接/基础版」文案；发布前真机自动化测试 62/62 PASS，零 JS 报错"
   ]
 }
