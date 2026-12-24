@@ -1,20 +1,20 @@
 {
-  "versionCode": 93,
-  "versionName": "3.37.5",
+  "versionCode": 94,
+  "versionName": "3.37.6",
   "size": "3.8 MB",
-  "md5": "eaa2ea915bdb381e329ad1e48547bc9b",
-  "downloadUrl": "https://wang559.github.io/liuliang-update/liuliang-monitor-93.apk",
+  "md5": "b4b14e383aa051e24ec16d4fc8c05773",
+  "downloadUrl": "https://wang559.github.io/liuliang-update/liuliang-monitor-94.apk",
   "downloadUrls": [
-    "https://wang559.github.io/liuliang-update/liuliang-monitor-93.apk",
-    "https://cdn.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-93.apk",
-    "https://fastly.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-93.apk",
-    "https://gcore.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-93.apk",
+    "https://wang559.github.io/liuliang-update/liuliang-monitor-94.apk",
+    "https://cdn.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-94.apk",
+    "https://fastly.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-94.apk",
+    "https://gcore.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-94.apk",
     "https://wang559.github.io/liuliang-update/liuliang-monitor.apk"
   ],
   "changelog": [
-    "修复重复提示升级与反复弹窗：同步 App 内版本常量与原生版本（93 / 3.37.5），并增加升级弹窗防重入保护，避免每次冷启动重复弹窗",
-    "首页「资源监控」改为双卡展示：前两个圆环按添加顺序分别显示两张流量卡各自的剩余流量（标签为对应平台名），第三个保留车辆里程",
-    "桌面经典 4×2 流量小组件重排为左右对等双卡：各含平台名、大数字、GB、短强调线，中间细分隔，保留状态胶囊、更新时间与底部纯文字按钮，C/E 双主题同步适配",
-    "沿用静态 TextView 强调线/分隔线，规避部分 ROM 启动器进程跨进程 setBackgroundResource 报错隐患"
+    "底部三个 tab 图标重新设计并放大：从 22px 放大到 26px、描边加粗，重画为更饱满的闭合造型，选中态实心填充区分",
+    "设备页顶部去掉「设备中枢」字样，卡片直接以「车辆 / 耳机」子 tab 起始，界面更干净",
+    "耳机页收敛标题与按钮：删除最上方「设备状态」标题行，其余标题改为纯文字左对齐、字号放大到 16px，弱化彩色图标块与附属迷你按钮",
+    "修复耳机连上后 App 内状态不同步：原生在蓝牙 ACL 连上/断开广播时推送 earConnection 事件并新增 cachedState 读取共享状态，JS 进入设备页/耳机子 tab 时同步，首页/设备页/耳机页/我的页状态保持一致"
   ]
 }
