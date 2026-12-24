@@ -1,19 +1,20 @@
 {
-  "versionCode": 92,
-  "versionName": "3.37.4",
+  "versionCode": 93,
+  "versionName": "3.37.5",
   "size": "3.8 MB",
-  "md5": "f16e212e85af168a2461514d728ad2b5",
-  "downloadUrl": "https://wang559.github.io/liuliang-update/liuliang-monitor-92.apk",
+  "md5": "eaa2ea915bdb381e329ad1e48547bc9b",
+  "downloadUrl": "https://wang559.github.io/liuliang-update/liuliang-monitor-93.apk",
   "downloadUrls": [
-    "https://wang559.github.io/liuliang-update/liuliang-monitor-92.apk",
-    "https://cdn.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-92.apk",
-    "https://fastly.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-92.apk",
-    "https://gcore.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-92.apk",
+    "https://wang559.github.io/liuliang-update/liuliang-monitor-93.apk",
+    "https://cdn.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-93.apk",
+    "https://fastly.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-93.apk",
+    "https://gcore.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-93.apk",
     "https://wang559.github.io/liuliang-update/liuliang-monitor.apk"
   ],
   "changelog": [
-    "深度修复桌面小组件真机载入报错：定位到部分 ROM（vivo OriginOS 等）启动器进程 apply 时对纯 View 动态 setBackgroundResource 抛跨进程异常，将流量 4×2 与耳机 2×2 强调线由纯 View 改为 TextView 并移除动态背景设置，规避跨进程反射失败",
-    "新增 WidgetDiag 自检：在小组件更新时主动执行 RemoteViews.apply 并将异常写入 widget_diag.log，便于后续真机定位",
-    "保留 v3.37.3 已确认的 C/E 双主题、适中圆角与纯文字按钮设计"
+    "修复重复提示升级与反复弹窗：同步 App 内版本常量与原生版本（93 / 3.37.5），并增加升级弹窗防重入保护，避免每次冷启动重复弹窗",
+    "首页「资源监控」改为双卡展示：前两个圆环按添加顺序分别显示两张流量卡各自的剩余流量（标签为对应平台名），第三个保留车辆里程",
+    "桌面经典 4×2 流量小组件重排为左右对等双卡：各含平台名、大数字、GB、短强调线，中间细分隔，保留状态胶囊、更新时间与底部纯文字按钮，C/E 双主题同步适配",
+    "沿用静态 TextView 强调线/分隔线，规避部分 ROM 启动器进程跨进程 setBackgroundResource 报错隐患"
   ]
 }
