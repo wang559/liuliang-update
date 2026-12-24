@@ -1,19 +1,19 @@
 {
-  "versionCode": 87,
-  "versionName": "3.36.9",
+  "versionCode": 88,
+  "versionName": "3.37.0",
   "size": "3.5 MB",
-  "md5": "276afa5324b245985b377823f59be8dc",
-  "downloadUrl": "https://wang559.github.io/liuliang-update/liuliang-monitor-87.apk",
+  "md5": "223b1eaf434c151b67e691471ccaa780",
+  "downloadUrl": "https://wang559.github.io/liuliang-update/liuliang-monitor-88.apk",
   "downloadUrls": [
-    "https://wang559.github.io/liuliang-update/liuliang-monitor-87.apk",
-    "https://cdn.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-87.apk",
-    "https://fastly.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-87.apk",
-    "https://gcore.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-87.apk",
+    "https://wang559.github.io/liuliang-update/liuliang-monitor-88.apk",
+    "https://cdn.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-88.apk",
+    "https://fastly.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-88.apk",
+    "https://gcore.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-88.apk",
     "https://wang559.github.io/liuliang-update/liuliang-monitor.apk"
   ],
   "changelog": [
-    "内部功能页（流量/耳机/隐私督察）恒浅色解耦：在三个内部页作用域覆写飞牛浅色令牌，卡片纯白+浅灰描边、正文恒深色，彻底消除老用户深色主题下的「浅头+深卡」割裂；弹层与车辆详情同步统一浅色风格",
-    "我的页边距与首页对齐：#fnhMine 补 -16px 负边距抵消，账号卡/设置卡/分组标题与首页同一坐标系",
-    "全页面卡片边距统一收窄 16px→12px（首页/我的/设备/流量/耳机/隐私督察全部一致），保持全面屏到顶到边、底部纯白三 tab 安全区、原生消除底部黑边；发布前真机全量自动化测试 62/62 PASS，零 JS 报错"
+    "首页图标去虚构并贴合流量管理定位：流量图标换为移动数据信号格，应用中心→流量卡（跳我的流量卡管理）、传输任务→刷新流量（触发真实刷新）",
+    "资源监控三个圆环改为真实数据驱动并可点击跳转：剩余流量/本月已用（点击→流量页）、车辆里程（点击→车辆页，无车况显示--），彻底去除虚构占比与在线状态",
+    "圆环数值显示优化：数值与单位同行居中、数值放大至15px（里程13px）、单位缩小至7px贴底、圆环扩至72px；下方三小卡改展示套餐总量·平台/账户余额/到期时间·剩余天数，全部真实数据驱动；发布前真机全量自动化测试 67/67 PASS，零 JS 报错"
   ]
 }
