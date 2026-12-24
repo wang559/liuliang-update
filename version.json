@@ -1,19 +1,19 @@
 {
-  "versionCode": 86,
-  "versionName": "3.36.8",
+  "versionCode": 87,
+  "versionName": "3.36.9",
   "size": "3.5 MB",
-  "md5": "e5be823b16d91a23c0cb842ba64e8a4c",
-  "downloadUrl": "https://wang559.github.io/liuliang-update/liuliang-monitor-86.apk",
+  "md5": "276afa5324b245985b377823f59be8dc",
+  "downloadUrl": "https://wang559.github.io/liuliang-update/liuliang-monitor-87.apk",
   "downloadUrls": [
-    "https://wang559.github.io/liuliang-update/liuliang-monitor-86.apk",
-    "https://cdn.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-86.apk",
-    "https://fastly.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-86.apk",
-    "https://gcore.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-86.apk",
+    "https://wang559.github.io/liuliang-update/liuliang-monitor-87.apk",
+    "https://cdn.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-87.apk",
+    "https://fastly.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-87.apk",
+    "https://gcore.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-87.apk",
     "https://wang559.github.io/liuliang-update/liuliang-monitor.apk"
   ],
   "changelog": [
-    "按已确认《全页面全面屏渲染》1:1 精修全页面视觉：全 6 页统一 5 段淡蓝渐变头色阶（#C7D6F5→#F3F3F3），首页头部与图标区拼接成同一条连续渐变，消除渐变提前收尾",
-    "全页面统一 16px 内容边距（首页资源监控卡、系统卡、我的设置卡、分组标题），与渲染稿对齐，消除左右边距不齐",
-    "保持全面屏到顶到边、底部纯白三 tab 安全区、原生消除底部黑边、移除虚构「局域网连接/基础版」文案；发布前真机自动化测试 62/62 PASS，零 JS 报错"
+    "内部功能页（流量/耳机/隐私督察）恒浅色解耦：在三个内部页作用域覆写飞牛浅色令牌，卡片纯白+浅灰描边、正文恒深色，彻底消除老用户深色主题下的「浅头+深卡」割裂；弹层与车辆详情同步统一浅色风格",
+    "我的页边距与首页对齐：#fnhMine 补 -16px 负边距抵消，账号卡/设置卡/分组标题与首页同一坐标系",
+    "全页面卡片边距统一收窄 16px→12px（首页/我的/设备/流量/耳机/隐私督察全部一致），保持全面屏到顶到边、底部纯白三 tab 安全区、原生消除底部黑边；发布前真机全量自动化测试 62/62 PASS，零 JS 报错"
   ]
 }
