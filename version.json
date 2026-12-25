@@ -1,20 +1,20 @@
 {
-  "versionCode": 94,
-  "versionName": "3.37.6",
+  "versionCode": 95,
+  "versionName": "3.37.7",
   "size": "3.8 MB",
-  "md5": "b4b14e383aa051e24ec16d4fc8c05773",
-  "downloadUrl": "https://wang559.github.io/liuliang-update/liuliang-monitor-94.apk",
+  "md5": "a4dc6d1ee6e25a1c07ff1281d2143823",
+  "downloadUrl": "https://wang559.github.io/liuliang-update/liuliang-monitor-95.apk",
   "downloadUrls": [
-    "https://wang559.github.io/liuliang-update/liuliang-monitor-94.apk",
-    "https://cdn.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-94.apk",
-    "https://fastly.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-94.apk",
-    "https://gcore.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-94.apk",
+    "https://wang559.github.io/liuliang-update/liuliang-monitor-95.apk",
+    "https://cdn.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-95.apk",
+    "https://fastly.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-95.apk",
+    "https://gcore.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-95.apk",
     "https://wang559.github.io/liuliang-update/liuliang-monitor.apk"
   ],
   "changelog": [
-    "底部三个 tab 图标重新设计并放大：从 22px 放大到 26px、描边加粗，重画为更饱满的闭合造型，选中态实心填充区分",
-    "设备页顶部去掉「设备中枢」字样，卡片直接以「车辆 / 耳机」子 tab 起始，界面更干净",
-    "耳机页收敛标题与按钮：删除最上方「设备状态」标题行，其余标题改为纯文字左对齐、字号放大到 16px，弱化彩色图标块与附属迷你按钮",
-    "修复耳机连上后 App 内状态不同步：原生在蓝牙 ACL 连上/断开广播时推送 earConnection 事件并新增 cachedState 读取共享状态，JS 进入设备页/耳机子 tab 时同步，首页/设备页/耳机页/我的页状态保持一致"
+    "耳机页未连接时也常显降噪模式/游戏模式/触控手势选项：未连接展示 6 个默认档位（禁用态），修复 ok:true+connected:false 误清空档位与刷新后误解禁的问题，保留标题左对齐与无二级按钮",
+    "流量页仪表卡数据展示重设计：大数字与单位 GB 合并为居中 tspan，去掉硬编码 x 偏移，数字加大到 42px，不再错位",
+    "流量页用量趋势图数据展示重设计：移除压线的矩形气泡，改为图例区两枚数值徽章（本次消耗 MB / 剩余流量 GB）带对应色点、数值加粗，曲线末端仅保留高亮圆点，画面干净无裁切",
+    "沿用已确认的流量双线双轴（剩余橙色/消耗主题绿）、耳机页标题左对齐与全面屏侧边逐级返回"
   ]
 }
