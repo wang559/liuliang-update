@@ -1,18 +1,18 @@
 {
-  "versionCode": 99,
-  "versionName": "3.37.11",
-  "size": "3.81 MB",
-  "md5": "a163ba386fac65cdfec6ac7701d41fa3",
-  "downloadUrl": "https://wang559.github.io/liuliang-update/liuliang-monitor-99.apk",
+  "versionCode": 100,
+  "versionName": "3.37.12",
+  "size": "3.85 MB",
+  "md5": "1b7e7d9122fec6115fdb9011c5b6ebf6",
+  "downloadUrl": "https://wang559.github.io/liuliang-update/liuliang-monitor-100.apk",
   "downloadUrls": [
-    "https://wang559.github.io/liuliang-update/liuliang-monitor-99.apk",
-    "https://cdn.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-99.apk",
-    "https://fastly.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-99.apk",
-    "https://gcore.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-99.apk",
+    "https://wang559.github.io/liuliang-update/liuliang-monitor-100.apk",
+    "https://cdn.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-100.apk",
+    "https://fastly.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-100.apk",
+    "https://gcore.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-100.apk",
     "https://wang559.github.io/liuliang-update/liuliang-monitor.apk"
   ],
   "changelog": [
-    "耳机全景台小组件真正按 4×2 渲染图落地：修正 targetCellHeight 3→2，真机默认占 4×2 与上方流量双卡等高，不再出现 4×3 高大一截与上下大片留白",
-    "重排中间行取消 weight 拉伸、固定 44dp 紧凑三行布局，电量环 42→44dp，去掉渲染图中不存在的状态标签，仅保留设备名/连接徽章/刷新、三电量环、当前模式卡、5 档降噪按钮与音乐带；已添加的小组件需删除后重新添加以套用新 4×2 占格"
+    "修复耳机全景台小组件底部大片白边：resizeMode 去掉 vertical 禁止纵向拉高、minResizeHeight=110dp 锁死 4×2 最小高度，根布局垂直居中，刷新时主动请求启动器将已存在旧实例对齐到 250×110dp（4×2）",
+    "小组件预览图由 4:3 老版重画为 640×320（4×2 比例），去掉「查看位置/按键设置」行，避免启动器按 4:3 预览分配 3 格；若升级后白边仍在，删除桌面旧小组件重新添加一次即可 4×2 等高无白边"
   ]
 }
