@@ -1,18 +1,18 @@
 {
-  "versionCode": 102,
-  "versionName": "3.37.14",
-  "size": "3.83 MB",
-  "md5": "735233d3c5c5dd021d2509edbcb61493",
-  "downloadUrl": "https://wang559.github.io/liuliang-update/liuliang-monitor-102.apk",
+  "versionCode": 103,
+  "versionName": "3.37.15",
+  "size": "3.85 MB",
+  "md5": "38b4ebd3515fd64edea0414a48a3f708",
+  "downloadUrl": "https://wang559.github.io/liuliang-update/liuliang-monitor-103.apk",
   "downloadUrls": [
-    "https://wang559.github.io/liuliang-update/liuliang-monitor-102.apk",
-    "https://cdn.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-102.apk",
-    "https://fastly.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-102.apk",
-    "https://gcore.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-102.apk",
+    "https://wang559.github.io/liuliang-update/liuliang-monitor-103.apk",
+    "https://cdn.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-103.apk",
+    "https://fastly.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-103.apk",
+    "https://gcore.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-103.apk",
     "https://wang559.github.io/liuliang-update/liuliang-monitor.apk"
   ],
   "changelog": [
-    "耳机全景台小组件占格由 4×2 缩为真正 4×1：targetCellHeight=1、minHeight/minResizeHeight=55dp，布局三行内容压缩进一格高度，保留设备名/状态/刷新、三路电量环、当前模式卡、5 档降噪与音乐带全部功能",
-    "解锁旧实例拖矮（minResizeHeight 110dp→55dp）、反射请求旧实例对齐 250×55dp、预览图重画为 640×160（4×1），根容器透明+卡片 wrap_content 延续无白边效果"
+    "耳机全景台小组件恢复真正 4×2 且内容撑满无白边：targetCellHeight=2、minHeight/minResizeHeight=110dp、resizeMode 锁 horizontal 禁止纵向拉高",
+    "卡片背景铺满占格（match_parent），中间行改 layout_height=0dp + layout_weight=1 自动撑开，三环与模式卡弹性填满两行；主题背景改回 panoRoot，反射 updateAppWidgetSize 250×110dp，预览图重画为 640×320（4×2）"
   ]
 }
