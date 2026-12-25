@@ -1,18 +1,18 @@
 {
-  "versionCode": 98,
-  "versionName": "3.37.10",
+  "versionCode": 99,
+  "versionName": "3.37.11",
   "size": "3.81 MB",
-  "md5": "83ea5ef9b01a497ffc491a9b82e4b7ae",
-  "downloadUrl": "https://wang559.github.io/liuliang-update/liuliang-monitor-98.apk",
+  "md5": "a163ba386fac65cdfec6ac7701d41fa3",
+  "downloadUrl": "https://wang559.github.io/liuliang-update/liuliang-monitor-99.apk",
   "downloadUrls": [
-    "https://wang559.github.io/liuliang-update/liuliang-monitor-98.apk",
-    "https://cdn.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-98.apk",
-    "https://fastly.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-98.apk",
-    "https://gcore.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-98.apk",
+    "https://wang559.github.io/liuliang-update/liuliang-monitor-99.apk",
+    "https://cdn.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-99.apk",
+    "https://fastly.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-99.apk",
+    "https://gcore.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-99.apk",
     "https://wang559.github.io/liuliang-update/liuliang-monitor.apk"
   ],
   "changelog": [
-    "全站字体分档放大：小字多补、大字少放（≤10px 补至 11~12px、10~13px ×1.16、13~18px ×1.12、>18px ×1.06），覆盖首页/设备/我的/设置弹窗等全部页面，文字更清晰无重叠截断",
-    "耳机全景台小组件由 4×3 调整为 4×2：最小高度 180dp→110dp，与流量双卡等高对齐；保留设备名/连接状态/刷新/三电量环/当前模式卡/5 档降噪按钮与播放音乐带，收起「查看位置/按键设置」第二行；已添加的小组件需重新添加一次以套用新 4×2 布局"
+    "耳机全景台小组件真正按 4×2 渲染图落地：修正 targetCellHeight 3→2，真机默认占 4×2 与上方流量双卡等高，不再出现 4×3 高大一截与上下大片留白",
+    "重排中间行取消 weight 拉伸、固定 44dp 紧凑三行布局，电量环 42→44dp，去掉渲染图中不存在的状态标签，仅保留设备名/连接徽章/刷新、三电量环、当前模式卡、5 档降噪按钮与音乐带；已添加的小组件需删除后重新添加以套用新 4×2 占格"
   ]
 }
