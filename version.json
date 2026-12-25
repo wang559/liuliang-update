@@ -1,18 +1,18 @@
 {
-  "versionCode": 97,
-  "versionName": "3.37.9",
+  "versionCode": 98,
+  "versionName": "3.37.10",
   "size": "3.81 MB",
-  "md5": "4bf1b288b68757f86ad8aa8f19c1937d",
-  "downloadUrl": "https://wang559.github.io/liuliang-update/liuliang-monitor-97.apk",
+  "md5": "83ea5ef9b01a497ffc491a9b82e4b7ae",
+  "downloadUrl": "https://wang559.github.io/liuliang-update/liuliang-monitor-98.apk",
   "downloadUrls": [
-    "https://wang559.github.io/liuliang-update/liuliang-monitor-97.apk",
-    "https://cdn.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-97.apk",
-    "https://fastly.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-97.apk",
-    "https://gcore.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-97.apk",
+    "https://wang559.github.io/liuliang-update/liuliang-monitor-98.apk",
+    "https://cdn.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-98.apk",
+    "https://fastly.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-98.apk",
+    "https://gcore.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-98.apk",
     "https://wang559.github.io/liuliang-update/liuliang-monitor.apk"
   ],
   "changelog": [
-    "「我的」页设置弹窗拆分：点「我的流量卡」只弹流量卡模块、点「耳机设置」只弹耳机模块、点「自动检查更新/关于方寸台」只弹通用模块，移除弹窗内三段切换条，模块不再混在一起",
-    "弹窗底栏改为固定布局、内容区独立滚动，完成按钮下方不再透出文字；浅色/深色主题均适配，完成/✕/遮罩/侧滑返回均回到「我的」Tab"
+    "全站字体分档放大：小字多补、大字少放（≤10px 补至 11~12px、10~13px ×1.16、13~18px ×1.12、>18px ×1.06），覆盖首页/设备/我的/设置弹窗等全部页面，文字更清晰无重叠截断",
+    "耳机全景台小组件由 4×3 调整为 4×2：最小高度 180dp→110dp，与流量双卡等高对齐；保留设备名/连接状态/刷新/三电量环/当前模式卡/5 档降噪按钮与播放音乐带，收起「查看位置/按键设置」第二行；已添加的小组件需重新添加一次以套用新 4×2 布局"
   ]
 }
