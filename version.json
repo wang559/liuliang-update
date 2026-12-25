@@ -1,20 +1,18 @@
 {
-  "versionCode": 96,
-  "versionName": "3.37.8",
+  "versionCode": 97,
+  "versionName": "3.37.9",
   "size": "3.81 MB",
-  "md5": "49c001de9ef147dc1cbd662ab1d008c8",
-  "downloadUrl": "https://wang559.github.io/liuliang-update/liuliang-monitor-96.apk",
+  "md5": "4bf1b288b68757f86ad8aa8f19c1937d",
+  "downloadUrl": "https://wang559.github.io/liuliang-update/liuliang-monitor-97.apk",
   "downloadUrls": [
-    "https://wang559.github.io/liuliang-update/liuliang-monitor-96.apk",
-    "https://cdn.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-96.apk",
-    "https://fastly.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-96.apk",
-    "https://gcore.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-96.apk",
+    "https://wang559.github.io/liuliang-update/liuliang-monitor-97.apk",
+    "https://cdn.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-97.apk",
+    "https://fastly.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-97.apk",
+    "https://gcore.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-97.apk",
     "https://wang559.github.io/liuliang-update/liuliang-monitor.apk"
   ],
   "changelog": [
-    "修复主题切换：解除第 20/24 节浅色 !important 锁定，7 套深色/彩色主题（科技/霓虹/活力/森林/鎏金/琥珀/曜石黑）独立配色生效，状态栏图标随明暗主题自适应，飞牛蓝白保持 1:1 不变",
-    "全面屏侧滑返回适配：在任意功能页侧滑先返回首页，首页再次侧滑弹出「是否退出方寸台」确认，同意后直接退出应用，不再按历史栈逐级回退",
-    "首页流量入口直达流量详情页：点击首页流量圆环/入口统一重置路由并跳转至流量详情页，按所点卡片选中对应流量卡",
-    "流量趋势图数据不再遮挡：重排边距与抽样时间标签，新增拖动/点击折线任意位置取数浮层（竖直准线 + 高亮点 + 时间/消耗/剩余数值），图例数值同步更新"
+    "「我的」页设置弹窗拆分：点「我的流量卡」只弹流量卡模块、点「耳机设置」只弹耳机模块、点「自动检查更新/关于方寸台」只弹通用模块，移除弹窗内三段切换条，模块不再混在一起",
+    "弹窗底栏改为固定布局、内容区独立滚动，完成按钮下方不再透出文字；浅色/深色主题均适配，完成/✕/遮罩/侧滑返回均回到「我的」Tab"
   ]
 }
