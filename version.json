@@ -1,18 +1,18 @@
 {
-  "versionCode": 100,
-  "versionName": "3.37.12",
+  "versionCode": 101,
+  "versionName": "3.37.13",
   "size": "3.85 MB",
-  "md5": "1b7e7d9122fec6115fdb9011c5b6ebf6",
-  "downloadUrl": "https://wang559.github.io/liuliang-update/liuliang-monitor-100.apk",
+  "md5": "01cd5e5cc3e972aa8807a37a7b0a504d",
+  "downloadUrl": "https://wang559.github.io/liuliang-update/liuliang-monitor-101.apk",
   "downloadUrls": [
-    "https://wang559.github.io/liuliang-update/liuliang-monitor-100.apk",
-    "https://cdn.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-100.apk",
-    "https://fastly.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-100.apk",
-    "https://gcore.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-100.apk",
+    "https://wang559.github.io/liuliang-update/liuliang-monitor-101.apk",
+    "https://cdn.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-101.apk",
+    "https://fastly.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-101.apk",
+    "https://gcore.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-101.apk",
     "https://wang559.github.io/liuliang-update/liuliang-monitor.apk"
   ],
   "changelog": [
-    "修复耳机全景台小组件底部大片白边：resizeMode 去掉 vertical 禁止纵向拉高、minResizeHeight=110dp 锁死 4×2 最小高度，根布局垂直居中，刷新时主动请求启动器将已存在旧实例对齐到 250×110dp（4×2）",
-    "小组件预览图由 4:3 老版重画为 640×320（4×2 比例），去掉「查看位置/按键设置」行，避免启动器按 4:3 预览分配 3 格；若升级后白边仍在，删除桌面旧小组件重新添加一次即可 4×2 等高无白边"
+    "根治耳机全景台小组件上下大白边：根容器改透明，卡片背景只包内容（wrap_content），无论启动器给旧实例分配多高占格，上下都透明露出壁纸，无需删掉重加小组件",
+    "resizeMode 恢复 horizontal|vertical，允许用户手动上下拖矮；主题背景改设到内容卡片，点击仍覆盖整块占格"
   ]
 }
