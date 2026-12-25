@@ -1,20 +1,20 @@
 {
-  "versionCode": 95,
-  "versionName": "3.37.7",
-  "size": "3.8 MB",
-  "md5": "a4dc6d1ee6e25a1c07ff1281d2143823",
-  "downloadUrl": "https://wang559.github.io/liuliang-update/liuliang-monitor-95.apk",
+  "versionCode": 96,
+  "versionName": "3.37.8",
+  "size": "3.81 MB",
+  "md5": "49c001de9ef147dc1cbd662ab1d008c8",
+  "downloadUrl": "https://wang559.github.io/liuliang-update/liuliang-monitor-96.apk",
   "downloadUrls": [
-    "https://wang559.github.io/liuliang-update/liuliang-monitor-95.apk",
-    "https://cdn.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-95.apk",
-    "https://fastly.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-95.apk",
-    "https://gcore.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-95.apk",
+    "https://wang559.github.io/liuliang-update/liuliang-monitor-96.apk",
+    "https://cdn.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-96.apk",
+    "https://fastly.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-96.apk",
+    "https://gcore.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-96.apk",
     "https://wang559.github.io/liuliang-update/liuliang-monitor.apk"
   ],
   "changelog": [
-    "耳机页未连接时也常显降噪模式/游戏模式/触控手势选项：未连接展示 6 个默认档位（禁用态），修复 ok:true+connected:false 误清空档位与刷新后误解禁的问题，保留标题左对齐与无二级按钮",
-    "流量页仪表卡数据展示重设计：大数字与单位 GB 合并为居中 tspan，去掉硬编码 x 偏移，数字加大到 42px，不再错位",
-    "流量页用量趋势图数据展示重设计：移除压线的矩形气泡，改为图例区两枚数值徽章（本次消耗 MB / 剩余流量 GB）带对应色点、数值加粗，曲线末端仅保留高亮圆点，画面干净无裁切",
-    "沿用已确认的流量双线双轴（剩余橙色/消耗主题绿）、耳机页标题左对齐与全面屏侧边逐级返回"
+    "修复主题切换：解除第 20/24 节浅色 !important 锁定，7 套深色/彩色主题（科技/霓虹/活力/森林/鎏金/琥珀/曜石黑）独立配色生效，状态栏图标随明暗主题自适应，飞牛蓝白保持 1:1 不变",
+    "全面屏侧滑返回适配：在任意功能页侧滑先返回首页，首页再次侧滑弹出「是否退出方寸台」确认，同意后直接退出应用，不再按历史栈逐级回退",
+    "首页流量入口直达流量详情页：点击首页流量圆环/入口统一重置路由并跳转至流量详情页，按所点卡片选中对应流量卡",
+    "流量趋势图数据不再遮挡：重排边距与抽样时间标签，新增拖动/点击折线任意位置取数浮层（竖直准线 + 高亮点 + 时间/消耗/剩余数值），图例数值同步更新"
   ]
 }
