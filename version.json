@@ -1,18 +1,18 @@
 {
-  "versionCode": 101,
-  "versionName": "3.37.13",
-  "size": "3.85 MB",
-  "md5": "01cd5e5cc3e972aa8807a37a7b0a504d",
-  "downloadUrl": "https://wang559.github.io/liuliang-update/liuliang-monitor-101.apk",
+  "versionCode": 102,
+  "versionName": "3.37.14",
+  "size": "3.83 MB",
+  "md5": "735233d3c5c5dd021d2509edbcb61493",
+  "downloadUrl": "https://wang559.github.io/liuliang-update/liuliang-monitor-102.apk",
   "downloadUrls": [
-    "https://wang559.github.io/liuliang-update/liuliang-monitor-101.apk",
-    "https://cdn.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-101.apk",
-    "https://fastly.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-101.apk",
-    "https://gcore.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-101.apk",
+    "https://wang559.github.io/liuliang-update/liuliang-monitor-102.apk",
+    "https://cdn.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-102.apk",
+    "https://fastly.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-102.apk",
+    "https://gcore.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-102.apk",
     "https://wang559.github.io/liuliang-update/liuliang-monitor.apk"
   ],
   "changelog": [
-    "根治耳机全景台小组件上下大白边：根容器改透明，卡片背景只包内容（wrap_content），无论启动器给旧实例分配多高占格，上下都透明露出壁纸，无需删掉重加小组件",
-    "resizeMode 恢复 horizontal|vertical，允许用户手动上下拖矮；主题背景改设到内容卡片，点击仍覆盖整块占格"
+    "耳机全景台小组件占格由 4×2 缩为真正 4×1：targetCellHeight=1、minHeight/minResizeHeight=55dp，布局三行内容压缩进一格高度，保留设备名/状态/刷新、三路电量环、当前模式卡、5 档降噪与音乐带全部功能",
+    "解锁旧实例拖矮（minResizeHeight 110dp→55dp）、反射请求旧实例对齐 250×55dp、预览图重画为 640×160（4×1），根容器透明+卡片 wrap_content 延续无白边效果"
   ]
 }
