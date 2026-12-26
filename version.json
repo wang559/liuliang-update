@@ -1,19 +1,19 @@
 {
-  "versionCode": 105,
-  "versionName": "3.37.17",
+  "versionCode": 106,
+  "versionName": "3.37.18",
   "size": "3.86 MB",
-  "md5": "fe47b5b13892bed16c9fab04e7c84243",
-  "downloadUrl": "https://wang559.github.io/liuliang-update/liuliang-monitor-105.apk",
+  "md5": "18495cd6ec4b9976b7c9b4d2dfa69ac5",
+  "downloadUrl": "https://wang559.github.io/liuliang-update/liuliang-monitor-106.apk",
   "downloadUrls": [
-    "https://wang559.github.io/liuliang-update/liuliang-monitor-105.apk",
-    "https://cdn.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-105.apk",
-    "https://fastly.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-105.apk",
-    "https://gcore.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-105.apk",
+    "https://wang559.github.io/liuliang-update/liuliang-monitor-106.apk",
+    "https://cdn.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-106.apk",
+    "https://fastly.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-106.apk",
+    "https://gcore.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-106.apk",
     "https://wang559.github.io/liuliang-update/liuliang-monitor.apk"
   ],
   "changelog": [
-    "设备页「正在播放」卡氛围频谱律动升级（方案A）：28根CSS柱改为WebView Canvas渲染，借鉴千千静听TtVisualizer算法（log1p对数压缩、attack 0.5快升/decay 0.9缓降、峰值缓降）",
-    "MVP 3种经典模式播放时每12秒柔和轮换：渐变柱状 → 镜像倒影 → 呼吸波形光晕；主题色实时读取--accent/--accent2自适应9套主题，DPR适配、页面隐藏/未授权暂停绘制省电",
-    "采集层与授权流程不变：仍取现有musicState.spec实时系统混音频段，纯本地不上传、不留存、不采麦克风；底部Tab、其他页面、桌面小组件保持原样"
+    "设备页「正在播放」授权引导优化：明确系统弹窗需选「全部应用 / 整个设备的音频」并点「立即开始」完成授权，降低在选应用列表处中断的概率",
+    "授权成功即时刷新：MusicCaptureController.onCaptureResult 置 capture=true 后主动 notifyChange，卡片立即离开引导态（不再等待 3 秒轮询）",
+    "承接 v3.37.17 的 Canvas 氛围频谱律动（千千静听式算法，3 模式柔和轮换），采集层与授权流程不变，纯本地不上传、不留存、不采麦克风"
   ]
 }
