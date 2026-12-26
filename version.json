@@ -1,18 +1,20 @@
 {
-  "versionCode": 103,
-  "versionName": "3.37.15",
-  "size": "3.85 MB",
-  "md5": "38b4ebd3515fd64edea0414a48a3f708",
-  "downloadUrl": "https://wang559.github.io/liuliang-update/liuliang-monitor-103.apk",
+  "versionCode": 104,
+  "versionName": "3.37.16",
+  "size": "3.86 MB",
+  "md5": "8a2fbf3b0739d54d2bf6a40aba80e9fa",
+  "downloadUrl": "https://wang559.github.io/liuliang-update/liuliang-monitor-104.apk",
   "downloadUrls": [
-    "https://wang559.github.io/liuliang-update/liuliang-monitor-103.apk",
-    "https://cdn.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-103.apk",
-    "https://fastly.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-103.apk",
-    "https://gcore.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-103.apk",
+    "https://wang559.github.io/liuliang-update/liuliang-monitor-104.apk",
+    "https://cdn.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-104.apk",
+    "https://fastly.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-104.apk",
+    "https://gcore.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-104.apk",
     "https://wang559.github.io/liuliang-update/liuliang-monitor.apk"
   ],
   "changelog": [
-    "耳机全景台小组件恢复真正 4×2 且内容撑满无白边：targetCellHeight=2、minHeight/minResizeHeight=110dp、resizeMode 锁 horizontal 禁止纵向拉高",
-    "卡片背景铺满占格（match_parent），中间行改 layout_height=0dp + layout_weight=1 自动撑开，三环与模式卡弹性填满两行；主题背景改回 panoRoot，反射 updateAppWidgetSize 250×110dp，预览图重画为 640×320（4×2）"
+    "隐私督察模块整体重构（方案B含原生改造）：P0 单页仪表盘「一屏体检结论 → 需关注前置 → 24h 热力 → 应用排行 → VPN 冲突提示 → 数据与留存 → 实时请求/终端」，底部 Tab 保持原样",
+    "F-01 体检分与需关注分类（明文/敏感/首次/重复/后台高频，本机规则估算）、F-02 应用聚合排行（今日/7天、请求/上传排序、Top域名、系统应用折叠）、F-03 24h 热力条与时段下钻",
+    "F-04 开关开启前/关闭前确认弹窗（明示占用系统唯一 VPN 槽位、可跳转系统设置）+ 冲突检测；F-05 采集端白名单降噪（勾选即不落盘）；F-06 本机 CSV 导出 + 留存 24h/7天可配置（20MB 上限保护）",
+    "原生 GuardStore/GuardPlugin 支持留存可配置、白名单、冲突检测与 list 上限 150→600；督察内容区加版本1·轻快弹簧动效，纯本地不上传、不解析 HTTPS 正文"
   ]
 }
