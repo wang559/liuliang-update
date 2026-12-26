@@ -1,19 +1,19 @@
 {
-  "versionCode": 106,
-  "versionName": "3.37.18",
-  "size": "3.86 MB",
-  "md5": "18495cd6ec4b9976b7c9b4d2dfa69ac5",
-  "downloadUrl": "https://wang559.github.io/liuliang-update/liuliang-monitor-106.apk",
+  "versionCode": 107,
+  "versionName": "3.37.19",
+  "size": "3.88 MB",
+  "md5": "57551974e6d4eed57c39c3159f843803",
+  "downloadUrl": "https://wang559.github.io/liuliang-update/liuliang-monitor-107.apk",
   "downloadUrls": [
-    "https://wang559.github.io/liuliang-update/liuliang-monitor-106.apk",
-    "https://cdn.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-106.apk",
-    "https://fastly.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-106.apk",
-    "https://gcore.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-106.apk",
+    "https://wang559.github.io/liuliang-update/liuliang-monitor-107.apk",
+    "https://cdn.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-107.apk",
+    "https://fastly.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-107.apk",
+    "https://gcore.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-107.apk",
     "https://wang559.github.io/liuliang-update/liuliang-monitor.apk"
   ],
   "changelog": [
-    "设备页「正在播放」授权引导优化：明确系统弹窗需选「全部应用 / 整个设备的音频」并点「立即开始」完成授权，降低在选应用列表处中断的概率",
-    "授权成功即时刷新：MusicCaptureController.onCaptureResult 置 capture=true 后主动 notifyChange，卡片立即离开引导态（不再等待 3 秒轮询）",
-    "承接 v3.37.17 的 Canvas 氛围频谱律动（千千静听式算法，3 模式柔和轮换），采集层与授权流程不变，纯本地不上传、不留存、不采麦克风"
+    "新增「WiFi 网络体检」独立模块（首页工具区入口，底部 Tab 不变）：连接概览（SSID/信号dBm/体检分/频段信道速率标准）+ 关键信息（IPv4/网关/掩码/DNS/IPv6/DHCP租期/BSSID），未授权降级展示不虚构",
+    "一键体检（本地规则诊断+优化建议+跳转系统设置，不自动改路由器）+ 网络测速（下行/上行/Ping/抖动，走公开无标识计速端点）+ 信道分布（2.4/5/6GHz柱状图+当前信道高亮，周边AP分布约2分钟更新）+ 局域网设备发现（ARP+OUI本地映射，仅发现不可拉黑、仅本机展示）",
+    "新增权限 ACCESS_WIFI_STATE / CHANGE_WIFI_STATE / NEARBY_WIFI_DEVICES(neverForLocation)；纯本地不上传、明示告知；承接 v3.37.17/18 的氛围频谱律动与授权引导优化"
   ]
 }
