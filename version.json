@@ -1,19 +1,19 @@
 {
-  "versionCode": 109,
-  "versionName": "3.37.21",
+  "versionCode": 110,
+  "versionName": "3.37.22",
   "size": "3.91 MB",
-  "md5": "72d40bd27650fc80cd92d0ab9faf405d",
-  "downloadUrl": "https://wang559.github.io/liuliang-update/liuliang-monitor-109.apk",
+  "md5": "5a6e7076f72b7d9b2c8b6c20d8944c33",
+  "downloadUrl": "https://wang559.github.io/liuliang-update/liuliang-monitor-110.apk",
   "downloadUrls": [
-    "https://wang559.github.io/liuliang-update/liuliang-monitor-109.apk",
-    "https://cdn.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-109.apk",
-    "https://fastly.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-109.apk",
-    "https://gcore.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-109.apk",
+    "https://wang559.github.io/liuliang-update/liuliang-monitor-110.apk",
+    "https://cdn.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-110.apk",
+    "https://fastly.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-110.apk",
+    "https://gcore.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-110.apk",
     "https://wang559.github.io/liuliang-update/liuliang-monitor.apk"
   ],
   "changelog": [
-    "取件助手 v1.1 通用提取引擎升级：覆盖「凭+码」「取件码/货码/货架号」「到X取」等句式并抽取地点与快递公司，显式排除尾号/验证码误抓；极兔「凭9-2-7018」类短信可正确提取",
-    "规则配置改为只填关键词（系统内置通用提取，无需正则）：输入关键词即只读扫描本机近 30 天短信，展示命中条数与提取预览（≤10 条），不入库不推进游标；保存后生效",
-    "App 内改为待取件/已取件分组展示（已取组可折叠），「标记已取」改为「取件」；4×2 小组件条目新增「取件」一步标记并刷新，前台分组列表即时同步；底部 Tab 与既有 6 个小组件不变"
+    "取件页左右边距由 31px 收至 16px，与设备页 / WiFi 页视觉对齐（仅调整 .pickup-wrap，其余页面与底部 Tab 不变）",
+    "取件小组件 4×2 保留上下滑动查看并做载入兼容加固：独立静态预览布局、主动通知数据变更、非空加载视图、空态固定高度，修复「载入窗口小部件时出现问题」",
+    "旧解析器存量一次性迁移：检测解析器版本后重置扫描游标回扫近 30 天短信，保留已取记录与去重 hash，解决升级后列表无数据"
   ]
 }
