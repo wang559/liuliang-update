@@ -1,19 +1,19 @@
 {
-  "versionCode": 113,
-  "versionName": "3.37.25",
-  "size": "3.95 MB",
-  "md5": "c90c27dc831f8a8ce6d072c50c86a19d",
-  "downloadUrl": "https://wang559.github.io/liuliang-update/liuliang-monitor-113.apk",
+  "versionCode": 114,
+  "versionName": "3.37.26",
+  "size": "3.97 MB",
+  "md5": "9bffdf1ed0629f6e5da91e562cedf3eb",
+  "downloadUrl": "https://wang559.github.io/liuliang-update/liuliang-monitor-114.apk",
   "downloadUrls": [
-    "https://wang559.github.io/liuliang-update/liuliang-monitor-113.apk",
-    "https://cdn.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-113.apk",
-    "https://fastly.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-113.apk",
-    "https://gcore.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-113.apk",
+    "https://wang559.github.io/liuliang-update/liuliang-monitor-114.apk",
+    "https://cdn.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-114.apk",
+    "https://fastly.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-114.apk",
+    "https://gcore.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-114.apk",
     "https://wang559.github.io/liuliang-update/liuliang-monitor.apk"
   ],
   "changelog": [
-    "我的页入口重整：设置弹窗由 3 个面板扩为 4 个，新增「设置 · 取件助手设置」独立面板，把识别总开关、取件识别规则、清空取件记录与精简明示告知从通用面板拆出；「通用设置」成为通用面板唯一入口（原「关于方寸台」行）；「自动检查更新」移至页面最底部并改为点击即检查（Toast 反馈，不打开设置面板）",
-    "取件助手 4×2 小组件接入 ThemeStore 主题换肤：背景/文字/翻页钮/取件按钮随 App 主题联动，去掉独有分隔线，预览图统一为深色科技风；主题切换时同步刷新小组件",
-    "「我的 → 设备与服务」新增「取件助手设置」直达行，点击直接进入取件助手设置；小组件空态提示同步为「打开 App · 我的 · 取件助手设置」；底部 Tab 与其他 6 个小组件不变"
+    "车辆模块重构为本 App 真实下发远控（全量 21 项）：二次确认、危险指令提示、幂等键与 2 秒节流、客观回执三态，失败或超时不默认成功；仅自用自有车场景",
+    "新增「一箱油跑多少公里」能耗统计、公开源挂牌油价（92/95/98/0#）、加油费测算与本地加油提醒；省份 / 油品 / 提醒阈值在「我的 → 车辆设置」切换；单箱历史图满 2 箱后展示",
+    "车辆界面采用纯方案 C（双栏一屏同屏）并对齐全 App 圆角、字阶、字重、分段控件、主按钮与简洁中文文案，隐藏协议码与技术字段；其余模块、底部 Tab 图标与小组件不变"
   ]
 }
