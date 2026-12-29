@@ -1,19 +1,19 @@
 {
-  "versionCode": 110,
-  "versionName": "3.37.22",
-  "size": "3.91 MB",
-  "md5": "5a6e7076f72b7d9b2c8b6c20d8944c33",
-  "downloadUrl": "https://wang559.github.io/liuliang-update/liuliang-monitor-110.apk",
+  "versionCode": 111,
+  "versionName": "3.37.23",
+  "size": "3.95 MB",
+  "md5": "e72600096ce7572d6429a32d58ba5c15",
+  "downloadUrl": "https://wang559.github.io/liuliang-update/liuliang-monitor-111.apk",
   "downloadUrls": [
-    "https://wang559.github.io/liuliang-update/liuliang-monitor-110.apk",
-    "https://cdn.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-110.apk",
-    "https://fastly.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-110.apk",
-    "https://gcore.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-110.apk",
+    "https://wang559.github.io/liuliang-update/liuliang-monitor-111.apk",
+    "https://cdn.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-111.apk",
+    "https://fastly.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-111.apk",
+    "https://gcore.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-111.apk",
     "https://wang559.github.io/liuliang-update/liuliang-monitor.apk"
   ],
   "changelog": [
-    "取件页左右边距由 31px 收至 16px，与设备页 / WiFi 页视觉对齐（仅调整 .pickup-wrap，其余页面与底部 Tab 不变）",
-    "取件小组件 4×2 保留上下滑动查看并做载入兼容加固：独立静态预览布局、主动通知数据变更、非空加载视图、空态固定高度，修复「载入窗口小部件时出现问题」",
-    "旧解析器存量一次性迁移：检测解析器版本后重置扫描游标回扫近 30 天短信，保留已取记录与去重 hash，解决升级后列表无数据"
+    "取件助手入口移至首页图标区（替换「刷新流量」图标），删除首页下方取件系统卡片；刷新流量仍可从首页流量卡区刷新按钮触达",
+    "取件页整体风格对齐 App：去顶部公示告知、统一字号与浅色白卡、「复制」「取件」按钮置于条目右侧行尾、新增待取/已取分段切换；识别总开关、规则、清空与精简明示告知统一迁入「我的 → 设置 → 通用 → 取件助手设置」",
+    "4×2 桌面小组件彻底移除 ListView + RemoteViewsService 集合视图，改纯静态 3 行 + 顶部翻页覆盖 ≤20 条，补齐 previewImage 与本地 inflate 自检，修复 HyperOS「载入窗口小部件时出现问题」；底部 Tab 与其他 6 个小组件不变"
   ]
 }
