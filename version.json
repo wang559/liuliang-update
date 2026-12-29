@@ -1,18 +1,19 @@
 {
-  "versionCode": 112,
-  "versionName": "3.37.24",
+  "versionCode": 113,
+  "versionName": "3.37.25",
   "size": "3.95 MB",
-  "md5": "5848b90bd6b1390a993e25fe6dae96c4",
-  "downloadUrl": "https://wang559.github.io/liuliang-update/liuliang-monitor-112.apk",
+  "md5": "c90c27dc831f8a8ce6d072c50c86a19d",
+  "downloadUrl": "https://wang559.github.io/liuliang-update/liuliang-monitor-113.apk",
   "downloadUrls": [
-    "https://wang559.github.io/liuliang-update/liuliang-monitor-112.apk",
-    "https://cdn.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-112.apk",
-    "https://fastly.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-112.apk",
-    "https://gcore.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-112.apk",
+    "https://wang559.github.io/liuliang-update/liuliang-monitor-113.apk",
+    "https://cdn.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-113.apk",
+    "https://fastly.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-113.apk",
+    "https://gcore.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-113.apk",
     "https://wang559.github.io/liuliang-update/liuliang-monitor.apk"
   ],
   "changelog": [
-    "修复取件助手 4×2 桌面小组件在 HyperOS 上「载入窗口小部件时出现问题」：对照其余 6 个正常组件定位到根因为分隔线使用了不在 RemoteViews 白名单内的 <View> 标签，改为无文本 <TextView> + 背景色，并同步修正预览布局与小组件描述文案",
-    "取件助手 v1.3 其余能力保持不变：首页图标入口、取件页统一风格与行尾按钮、通用设置归拢识别总开关/规则/清空与明示告知、静态 3 行翻页小组件；底部 Tab 与其他 6 个小组件不变"
+    "我的页入口重整：设置弹窗由 3 个面板扩为 4 个，新增「设置 · 取件助手设置」独立面板，把识别总开关、取件识别规则、清空取件记录与精简明示告知从通用面板拆出；「通用设置」成为通用面板唯一入口（原「关于方寸台」行）；「自动检查更新」移至页面最底部并改为点击即检查（Toast 反馈，不打开设置面板）",
+    "取件助手 4×2 小组件接入 ThemeStore 主题换肤：背景/文字/翻页钮/取件按钮随 App 主题联动，去掉独有分隔线，预览图统一为深色科技风；主题切换时同步刷新小组件",
+    "「我的 → 设备与服务」新增「取件助手设置」直达行，点击直接进入取件助手设置；小组件空态提示同步为「打开 App · 我的 · 取件助手设置」；底部 Tab 与其他 6 个小组件不变"
   ]
 }
