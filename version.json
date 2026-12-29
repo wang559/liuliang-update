@@ -1,19 +1,20 @@
 {
-  "versionCode": 114,
-  "versionName": "3.37.26",
+  "versionCode": 115,
+  "versionName": "3.37.27",
   "size": "3.97 MB",
-  "md5": "9bffdf1ed0629f6e5da91e562cedf3eb",
-  "downloadUrl": "https://wang559.github.io/liuliang-update/liuliang-monitor-114.apk",
+  "md5": "febb36aed2d1df4f95c8f91c169c6a73",
+  "downloadUrl": "https://wang559.github.io/liuliang-update/liuliang-monitor-115.apk",
   "downloadUrls": [
-    "https://wang559.github.io/liuliang-update/liuliang-monitor-114.apk",
-    "https://cdn.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-114.apk",
-    "https://fastly.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-114.apk",
-    "https://gcore.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-114.apk",
+    "https://wang559.github.io/liuliang-update/liuliang-monitor-115.apk",
+    "https://cdn.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-115.apk",
+    "https://fastly.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-115.apk",
+    "https://gcore.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-115.apk",
     "https://wang559.github.io/liuliang-update/liuliang-monitor.apk"
   ],
   "changelog": [
-    "车辆模块重构为本 App 真实下发远控（全量 21 项）：二次确认、危险指令提示、幂等键与 2 秒节流、客观回执三态，失败或超时不默认成功；仅自用自有车场景",
-    "新增「一箱油跑多少公里」能耗统计、公开源挂牌油价（92/95/98/0#）、加油费测算与本地加油提醒；省份 / 油品 / 提醒阈值在「我的 → 车辆设置」切换；单箱历史图满 2 箱后展示",
-    "车辆界面采用纯方案 C（双栏一屏同屏）并对齐全 App 圆角、字阶、字重、分段控件、主按钮与简洁中文文案，隐藏协议码与技术字段；其余模块、底部 Tab 图标与小组件不变"
+    "车辆首屏车图增加明显底部地面阴影（双层椭圆柔光 + 图片投影），导入空白或白底车图也有落地感，深色主题同步适配",
+    "「完整车况」二级页改为只显示车况详情，移除车图与旧只读远控、温度控制；换图与重登在首屏，解绑保留在详情页底部",
+    "取件助手 4×2 小组件改为取件码独占上排完整显示、门店与时间在下一排，解决取件码遮挡",
+    "「更多控制」按 5 个功能分组卡片化展示全量 21 项，两个按钮一行，落单占整行；二次确认与回执逻辑不变；其余模块、底部 Tab 图标与主题不变"
   ]
 }
