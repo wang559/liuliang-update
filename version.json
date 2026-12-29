@@ -1,19 +1,18 @@
 {
-  "versionCode": 111,
-  "versionName": "3.37.23",
+  "versionCode": 112,
+  "versionName": "3.37.24",
   "size": "3.95 MB",
-  "md5": "e72600096ce7572d6429a32d58ba5c15",
-  "downloadUrl": "https://wang559.github.io/liuliang-update/liuliang-monitor-111.apk",
+  "md5": "5848b90bd6b1390a993e25fe6dae96c4",
+  "downloadUrl": "https://wang559.github.io/liuliang-update/liuliang-monitor-112.apk",
   "downloadUrls": [
-    "https://wang559.github.io/liuliang-update/liuliang-monitor-111.apk",
-    "https://cdn.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-111.apk",
-    "https://fastly.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-111.apk",
-    "https://gcore.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-111.apk",
+    "https://wang559.github.io/liuliang-update/liuliang-monitor-112.apk",
+    "https://cdn.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-112.apk",
+    "https://fastly.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-112.apk",
+    "https://gcore.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-112.apk",
     "https://wang559.github.io/liuliang-update/liuliang-monitor.apk"
   ],
   "changelog": [
-    "取件助手入口移至首页图标区（替换「刷新流量」图标），删除首页下方取件系统卡片；刷新流量仍可从首页流量卡区刷新按钮触达",
-    "取件页整体风格对齐 App：去顶部公示告知、统一字号与浅色白卡、「复制」「取件」按钮置于条目右侧行尾、新增待取/已取分段切换；识别总开关、规则、清空与精简明示告知统一迁入「我的 → 设置 → 通用 → 取件助手设置」",
-    "4×2 桌面小组件彻底移除 ListView + RemoteViewsService 集合视图，改纯静态 3 行 + 顶部翻页覆盖 ≤20 条，补齐 previewImage 与本地 inflate 自检，修复 HyperOS「载入窗口小部件时出现问题」；底部 Tab 与其他 6 个小组件不变"
+    "修复取件助手 4×2 桌面小组件在 HyperOS 上「载入窗口小部件时出现问题」：对照其余 6 个正常组件定位到根因为分隔线使用了不在 RemoteViews 白名单内的 <View> 标签，改为无文本 <TextView> + 背景色，并同步修正预览布局与小组件描述文案",
+    "取件助手 v1.3 其余能力保持不变：首页图标入口、取件页统一风格与行尾按钮、通用设置归拢识别总开关/规则/清空与明示告知、静态 3 行翻页小组件；底部 Tab 与其他 6 个小组件不变"
   ]
 }
