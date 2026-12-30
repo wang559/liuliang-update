@@ -1,20 +1,21 @@
 {
-  "versionCode": 115,
-  "versionName": "3.37.27",
+  "versionCode": 116,
+  "versionName": "3.37.28",
   "size": "3.97 MB",
-  "md5": "febb36aed2d1df4f95c8f91c169c6a73",
-  "downloadUrl": "https://wang559.github.io/liuliang-update/liuliang-monitor-115.apk",
+  "md5": "0030ae37b6b2ece954ec330b65431d64",
+  "downloadUrl": "https://wang559.github.io/liuliang-update/liuliang-monitor-116.apk",
   "downloadUrls": [
-    "https://wang559.github.io/liuliang-update/liuliang-monitor-115.apk",
-    "https://cdn.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-115.apk",
-    "https://fastly.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-115.apk",
-    "https://gcore.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-115.apk",
+    "https://wang559.github.io/liuliang-update/liuliang-monitor-116.apk",
+    "https://cdn.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-116.apk",
+    "https://fastly.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-116.apk",
+    "https://gcore.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-116.apk",
     "https://wang559.github.io/liuliang-update/liuliang-monitor.apk"
   ],
   "changelog": [
-    "车辆首屏车图增加明显底部地面阴影（双层椭圆柔光 + 图片投影），导入空白或白底车图也有落地感，深色主题同步适配",
-    "「完整车况」二级页改为只显示车况详情，移除车图与旧只读远控、温度控制；换图与重登在首屏，解绑保留在详情页底部",
-    "取件助手 4×2 小组件改为取件码独占上排完整显示、门店与时间在下一排，解决取件码遮挡",
-    "「更多控制」按 5 个功能分组卡片化展示全量 21 项，两个按钮一行，落单占整行；二次确认与回执逻辑不变；其余模块、底部 Tab 图标与主题不变"
+    "设备页改为车辆与耳机两张纵向卡片，移除底部两个功能入口，车图复用车辆档位 3 底部阴影并同步 7 套深色主题",
+    "「我的」页与通用设置收口：偏好归入通用设置、版本更新只保留一处入口，通用设置仅保留主题外观 / 消息通知 / 清空查询缓存三个按钮并删除长描述",
+    "耳机连接通知精确化：仅按已记录 MAC 精确匹配，控制通道真正建链成功才提示，10 秒防抖且通知不再跳转 App，减少误弹与误触",
+    "前端公共 helper（esc / txt / setTxt / battOk / daysLeft / callPlugin / copyToClipboard / overlayOpen）抽取去重，两套互补手势系统保持不变",
+    "审核 9 项修复：解绑保留本地车辆数据、AutoAI 回执 unsupported 状态、静默令牌失效单次提示、加油提醒 1 小时节流、独立 cmdExec 线程池、更新包跨源重下与旧包清理、JUnit 离线失败测试；底部 Tab 图标与其他模块不变"
   ]
 }
