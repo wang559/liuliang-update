@@ -1,21 +1,21 @@
 {
-  "versionCode": 116,
-  "versionName": "3.37.28",
-  "size": "3.97 MB",
-  "md5": "0030ae37b6b2ece954ec330b65431d64",
-  "downloadUrl": "https://wang559.github.io/liuliang-update/liuliang-monitor-116.apk",
+  "versionCode": 120,
+  "versionName": "3.37.32",
+  "size": "3.99 MB",
+  "md5": "bce3066e451fa83a1c96d46818aa3cda",
+  "downloadUrl": "https://wang559.github.io/liuliang-update/liuliang-monitor-120.apk",
   "downloadUrls": [
-    "https://wang559.github.io/liuliang-update/liuliang-monitor-116.apk",
-    "https://cdn.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-116.apk",
-    "https://fastly.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-116.apk",
-    "https://gcore.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-116.apk",
+    "https://wang559.github.io/liuliang-update/liuliang-monitor-120.apk",
+    "https://cdn.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-120.apk",
+    "https://fastly.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-120.apk",
+    "https://gcore.jsdelivr.net/gh/wang559/liuliang-update@main/liuliang-monitor-120.apk",
     "https://wang559.github.io/liuliang-update/liuliang-monitor.apk"
   ],
   "changelog": [
-    "设备页改为车辆与耳机两张纵向卡片，移除底部两个功能入口，车图复用车辆档位 3 底部阴影并同步 7 套深色主题",
-    "「我的」页与通用设置收口：偏好归入通用设置、版本更新只保留一处入口，通用设置仅保留主题外观 / 消息通知 / 清空查询缓存三个按钮并删除长描述",
-    "耳机连接通知精确化：仅按已记录 MAC 精确匹配，控制通道真正建链成功才提示，10 秒防抖且通知不再跳转 App，减少误弹与误触",
-    "前端公共 helper（esc / txt / setTxt / battOk / daysLeft / callPlugin / copyToClipboard / overlayOpen）抽取去重，两套互补手势系统保持不变",
-    "审核 9 项修复：解绑保留本地车辆数据、AutoAI 回执 unsupported 状态、静默令牌失效单次提示、加油提醒 1 小时节流、独立 cmdExec 线程池、更新包跨源重下与旧包清理、JUnit 离线失败测试；底部 Tab 图标与其他模块不变"
+    "车况原始数据只读排查入口：完整车况底部新增「车况原始数据」，可切换查看网关原始报文与解析结果并复制，仅本机读取、不上传、不新申请权限；解绑时一并清除",
+    "油量缺失显示修复：取不到油量与油量格数时不再显示「-- L · 0%」与「油量正常」，改显「--」与「油量状态未知」",
+    "端到端加密对接 homestash 数据服务：首页 NAS 状态卡与 UPS 卡、体重数据页、资源监控页、首页头部固定与自动刷新、手动刷新反馈",
+    "体重页按内页规范重排（渐变页头返回 + 12px 白卡 + 渐变图标 + 统一字号），修复窄卡与文字截断",
+    "原生监控未授权或已过期时隐藏 Docker 容器行，避免误报 Docker 不可用；此前已含车辆远控 21 项、能耗油价、取件助手与设备页设置收口；底部 Tab 图标不变"
   ]
 }
